@@ -12,10 +12,10 @@
   font-size: var(--text-section);
   margin: 20px 0 24px;
   font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.2;
 }
 .heading h2 span {
   color: var(--accent-ink);
@@ -36,13 +36,13 @@
   background: var(--night);
   color: #fff;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 0;
 }
 .visual {
   position: relative;
   height: 210px;
   overflow: hidden;
-  background: #f5e4db;
+  background: var(--surface);
 }
 .photo {
   object-fit: cover;
@@ -58,19 +58,19 @@
   padding: 30px 32px 14px;
 }
 .label {
-  color: #ff9b6b;
+  color: var(--accent);
   font-size: var(--text-caption);
   margin-bottom: 18px;
 }
 .copy h3 {
   font-size: var(--text-heading);
-  font-weight: 400;
-  line-height: 1.12;
-  letter-spacing: var(--tracking-display);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: normal;
   margin-bottom: 18px;
   max-width: 420px;
   font-family: var(--font-display);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .copy p {
   color: #dbe3ec;
@@ -101,8 +101,8 @@
   font-size: var(--text-action);
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
   border-color: #ffffff40;
 }
 .action svg {
@@ -113,7 +113,7 @@
 }
 .offer[data-offer="matieres"] {
   background: var(--surface);
-  color: #101b2e;
+  color: var(--ink);
 }
 .offer[data-offer="matieres"] .label {
   color: var(--accent-ink);
@@ -138,6 +138,9 @@
   }
   .heading h2 {
     margin: 18px 0 20px;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: normal;
   }
   .heading > p {
     font-size: var(--text-body);

@@ -45,7 +45,7 @@ export default function MachineGallery() {
             </button>
           ))}
         </div>
-        <span className={s.modelCounter}>Tout-électrique</span>
+        <span className={s.modelCounter}>Entièrement électrique</span>
       </div>
       <div
         id="machine-panel"
@@ -65,8 +65,8 @@ export default function MachineGallery() {
           </h3>
           <p>{machine.description}</p>
           <div className={s.galleryTags}>
-            <span>Tout-électrique</span>
-            <span>INJECTVISOR-V70</span>
+            <span>Entièrement électrique</span>
+            <span>INJECTVISOR V70</span>
           </div>
           <Link
             href={"/machines/" + machine.slug}

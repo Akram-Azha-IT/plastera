@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import HomeMotion from "./HomeMotion";
-import ShutterHero from "./ShutterHero";
+import IndustrialHero from "./IndustrialHero";
 import BusinessUniverses from "./BusinessUniverses";
 import MachineFamilies from "./MachineFamilies";
 import IndustrialApplications from "./IndustrialApplications";
@@ -10,7 +10,7 @@ import s from "./HomeExperience.module.css";
 export default function IndustrialHome() {
   return (
     <HomeMotion>
-      <ShutterHero />
+      <IndustrialHero />
       <BusinessUniverses />
       <section className={s.catalog}>
         <div className="shell">
@@ -59,7 +59,7 @@ export default function IndustrialHome() {
               <br />
               Chaque polymère a son rôle à jouer.
             </p>
-            <Link className="button button-blue" href="/matieres-premieres">
+            <Link className="button button-light" href="/matieres-premieres">
               Explorer nos polymères <ArrowUpRight size={18} />
             </Link>
           </div>

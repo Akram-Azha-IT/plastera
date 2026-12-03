@@ -49,7 +49,7 @@ SOFTWARE.
 
 ## Tanker typeface
 
-The homepage hero and the machine/material cards use Tanker Regular, published by Indian Type Foundry through [Fontshare](https://www.fontshare.com/fonts/tanker). The font is locally hosted at `public/fonts/Tanker-Regular.otf`. Its ITF Free Font License is included in `public/fonts/Tanker-LICENSE.txt`.
+The archived ShutterHero implementation used Tanker Regular, published by Indian Type Foundry through [Fontshare](https://www.fontshare.com/fonts/tanker). The font is locally hosted at `public/fonts/Tanker-Regular.otf`. Its ITF Free Font License is included in `public/fonts/Tanker-LICENSE.txt`.
 
 ## Supplied Shibaura video
 
@@ -59,3 +59,10 @@ The homepage hero and the machine/material cards use Tanker Regular, published b
 ## Industrial application cards
 
 `IndustrialApplications.tsx` adapts the light rounded-card styling of the site owner’s supplied “Features 10 Orbit” reference to the existing industrial sectors. It reuses the previously documented automotive, packaging and machining photographs. The scrolling layout is independently reconstructed from the publicly shipped “Exclusive Partners” section at [Azhar Plastics](https://azharplastics.com/): desktop sticky heading with a flowing card column, and a mobile horizontal rail. No reference-site partner assets or application source are bundled. Framer Motion provides the reveal animations. Headings and buttons use the existing Tanker typeface; body copy retains Geist. Plastera’s orange replaces the reference’s lime accent.
+
+
+## Current industrial theme and Barlow
+
+The active IndustrialHero, navigation and shared components adapt the observed KraussMaffei design language to Plastera content. No KraussMaffei logos, product imagery or DINPro font files are bundled. The audit and implementation decisions are documented in docs/design-system-kraussmaffei.md.
+
+Barlow Light, Regular, Medium and Bold are self-hosted from the Google Fonts distribution at https://github.com/google/fonts/tree/main/ofl/barlow, under the SIL Open Font License. Copyright and license: public/fonts/OFL-Barlow.txt. Barlow is an intentional substitute for the reference DINPro typeface.

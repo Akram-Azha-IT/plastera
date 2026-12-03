@@ -24,19 +24,19 @@
   font-size: var(--text-action);
   font-weight: 400;
   line-height: 1.35;
-  border-radius: 6px;
+  border-radius: 0;
   transition:
     background 0.25s,
     color 0.25s,
     border-color 0.25s;
   font-family: var(--font-display);
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .familyTabs button[aria-selected="true"] {
-  background: var(--accent-ink);
-  color: white;
-  border-color: var(--accent-ink);
+  background: var(--accent);
+  color: var(--ink);
+  border-color: var(--accent);
 }
 .familyTabs button:hover {
   border-color: var(--accent-ink);
@@ -56,20 +56,20 @@
   height: 260px;
   position: relative;
   overflow: hidden;
-  border-radius: 6px;
-  background: #101b2e;
+  border-radius: 0;
+  background: var(--ink);
 }
 .photo {
   object-fit: cover;
 }
 .familyCopy h2 {
   font-size: var(--text-section);
-  line-height: 1.12;
-  letter-spacing: var(--tracking-display);
+  line-height: 1.2;
+  letter-spacing: normal;
   margin: 15px 0;
   font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
+  font-weight: 500;
+  text-transform: none;
 }
 .familyCopy > p {
   font-size: var(--text-body);
@@ -91,8 +91,8 @@
   text-underline-offset: 5px;
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .modelSection,
 .solutions {
@@ -108,11 +108,11 @@
 .modelHeading h3,
 .solutions > h3 {
   font-size: var(--text-heading);
-  line-height: 1.12;
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: normal;
   font-family: var(--font-display);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .modelHeading p,
 .solutions > p {
@@ -128,8 +128,8 @@
   color: var(--accent-ink);
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .filters {
   display: grid;
@@ -149,7 +149,7 @@
   border: 1px solid #bdc9dc;
   min-height: 54px;
   padding: 0 15px;
-  border-radius: 6px;
+  border-radius: 0;
   background: #fff;
 }
 .filters input,
@@ -160,7 +160,7 @@
   border: 0;
   outline: none;
   background: transparent;
-  color: #101b2e;
+  color: var(--ink);
   width: 100%;
   min-width: 0;
 }
@@ -207,8 +207,8 @@
   color: var(--accent-ink);
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .modelGroups {
   display: grid;
@@ -218,19 +218,19 @@
 .modelGroup h4 {
   padding: 17px 0;
   font-size: var(--text-card);
-  font-weight: 400;
+  font-weight: 500;
   border-top: 0;
   font-family: var(--font-display);
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-  line-height: 1.12;
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.2;
 }
 .modelGroup {
   min-width: 0;
   padding: 8px 18px 18px;
   background: rgba(255, 255, 255, 0.88);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 0;
 }
 .modelGroup ul {
   list-style: none;
@@ -254,11 +254,11 @@
 }
 .modelName strong {
   display: block;
-  font-size: 22px;
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: normal;
   font-family: var(--font-display);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .modelName span {
   font-size: var(--text-caption);
@@ -281,8 +281,8 @@
   padding: 10px;
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 .quoteLink {
   display: inline-flex;
@@ -292,17 +292,18 @@
   min-height: 44px;
   min-width: 88px;
   padding: 12px 15px;
-  border-radius: 5px;
-  background: var(--accent-ink);
-  color: white;
-  font-size: var(--text-action);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 16px;
   font-weight: 400;
   font-family: var(--font-display);
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
+  border: 1px solid var(--accent);
 }
 .quoteLink:hover {
-  background: var(--accent-hover);
+  background: var(--accent);
 }
 .availability {
   font-size: var(--text-caption);
@@ -313,15 +314,15 @@
   grid-column: 1/-1;
   background: var(--surface);
   padding: 35px;
-  border-radius: 6px;
+  border-radius: 0;
 }
 .empty h4 {
   font-size: var(--text-card);
-  font-weight: 400;
+  font-weight: 500;
   font-family: var(--font-display);
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-  line-height: 1.12;
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.2;
 }
 .empty p {
   font-size: var(--text-body);
@@ -336,7 +337,7 @@
 .solutionGrid article {
   padding: 27px;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 0;
   display: flex;
   flex-direction: column;
   align-items: start;
@@ -344,11 +345,11 @@
 }
 .solutionGrid h4 {
   font-size: var(--text-card);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
+  font-weight: 500;
+  letter-spacing: normal;
   font-family: var(--font-display);
-  text-transform: uppercase;
-  line-height: 1.12;
+  text-transform: none;
+  line-height: 1.2;
 }
 .solutionGrid p {
   font-size: var(--text-body);
@@ -365,8 +366,8 @@
   color: var(--accent-ink);
   font-weight: 400;
   font-family: var(--font-display);
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  letter-spacing: normal;
+  text-transform: none;
 }
 @media (max-width: 800px) {
   .familyNav {
@@ -394,6 +395,10 @@
   }
   .familyCopy h2 {
     margin: 12px 0;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: var(--text-section);
   }
   .familyCopy > .eyebrow {
     display: none;
@@ -408,8 +413,8 @@
     padding: 14px 18px;
     font-family: var(--font-display);
     font-weight: 400;
-    letter-spacing: var(--tracking-display);
-    text-transform: uppercase;
+    letter-spacing: normal;
+    text-transform: none;
   }
   .modelSection,
   .solutions {
@@ -423,10 +428,10 @@
   .solutions > h3 {
     font-size: var(--text-heading);
     font-family: var(--font-display);
-    font-weight: 400;
-    letter-spacing: var(--tracking-display);
-    text-transform: uppercase;
-    line-height: 1.12;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: none;
+    line-height: 1.2;
   }
   .adviceLink {
     margin-top: 8px;
@@ -448,7 +453,11 @@
   .quoteLink {
     min-width: 79px;
     padding: 12px;
-    background: var(--accent-ink);
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 400;
   }
   .detailLink {
     padding: 9px;
@@ -468,7 +477,11 @@
   .quoteLink {
     min-width: 70px;
     gap: 6px;
-    background: var(--accent-ink);
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 400;
   }
   .detailLink {
     padding: 8px;

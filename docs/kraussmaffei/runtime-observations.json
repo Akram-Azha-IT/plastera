@@ -1,0 +1,1853 @@
+{
+  "auditedOn": "2026-12-02",
+  "method": "Installed Chrome, headless, isolated profile, Chrome DevTools Protocol",
+  "consent": "Necessary cookies only",
+  "home": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "fontsLoaded": true,
+      "items": {
+        "body": [
+          {
+            "tag": "BODY",
+            "text": "<iframe data-cookieconsent=\"statistics\" data-cookieblock-src=\"https://www.googletagmanager",
+            "classes": "bg-[size:100vw] bg-repeat-y relative overflow-x-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(255, 255, 255)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 7871.375
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#intro": [
+          {
+            "tag": "DIV",
+            "text": "KraussMaffei Company Career Press Customer portal AHEAD-Blog Digital Solutions Industries ",
+            "classes": "w-full fixed top-0 z-50",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 64
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#top-nav": [],
+        "#desktop-navigation": [],
+        "main": [
+          {
+            "tag": "MAIN",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "w-full overflow-hidden z-[9] mt-[60px] lg:mt-[124px] relative",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 60,
+              "width": 390,
+              "height": 6115.375
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".default-swiper": [
+          {
+            "tag": "DIV",
+            "text": "",
+            "classes": "default-swiper default-swiper-1 min-w-screen max-h-screen aspect-video md:aspect-[3/2] lg:aspect-[6/3] xl:aspect-[7/3] overflow-hidden relative w-screen 1 swiper-initialized swiper-horizontal swiper-backface-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 60,
+              "width": 390,
+              "height": 219.375
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#tech-icons": [
+          {
+            "tag": "DIV",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 sm:gap-4 py-2 sm:py-0",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "grid",
+            "rect": {
+              "x": 32,
+              "y": 279.375,
+              "width": 326,
+              "height": 244
+            },
+            "padding": "8px 0px",
+            "gap": "8px",
+            "columns": "326px",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".polygon-bg": [
+          {
+            "tag": "DIV",
+            "text": "Highlights FrontIQ Light Innovative headlights – manufactured using ColorForm The “FrontIQ",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 779.375,
+              "width": 390,
+              "height": 340
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Unternehmen Pioneers for over 188 years Making a difference worldwide As one of the world’",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 left-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 2311.375,
+              "width": 390,
+              "height": 344
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Service portfolio Our service Shaping success together Individual challenges call for conv",
+            "classes": "lg:absolute bottom-16 lg:bottom-[unset] top-[unset] lg:top-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 3903.375,
+              "width": 390,
+              "height": 260
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h2": [
+          {
+            "tag": "H2",
+            "text": "News & Events",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 1231.375,
+              "width": 326,
+              "height": 32
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Our solutions for your industry.",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 2783.375,
+              "width": 326,
+              "height": 64
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Marketplace",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 4511.375,
+              "width": 326,
+              "height": 32
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h3": [
+          {
+            "tag": "H3",
+            "text": "Digital Transparency for Consistently High Quality",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 56,
+              "y": 1619.375,
+              "width": 278,
+              "height": 56
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "From Parsdorf to the U.S.",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 402,
+              "y": 1619.375,
+              "width": 278,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "Anniversary at KraussMaffei Corporation",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 748,
+              "y": 1619.375,
+              "width": 278,
+              "height": 56
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".square-button a": [
+          {
+            "tag": "A",
+            "text": "More about the technology",
+            "classes": "",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 80,
+              "y": 997.375,
+              "width": 230,
+              "height": 74
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "AHEAD",
+            "classes": "cursor-pointer --active",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(255, 131, 0, 0.694)",
+            "display": "flex",
+            "rect": {
+              "x": 32,
+              "y": 1279.375,
+              "width": 102.65625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "cursor-pointer",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 142.65625,
+              "y": 1279.375,
+              "width": 91.640625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer footer": [
+          {
+            "tag": "FOOTER",
+            "text": "Company Career Press Customer portal Search Industries Plastics Machinery Service Worldwid",
+            "classes": "px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 lg:pt-16 pb-8 sm:pb-10 lg:pb-12 bg-[#F2F5F7] relative z-10 ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(242, 245, 247)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 6175.375,
+              "width": 390,
+              "height": 1696
+            },
+            "padding": "32px 16px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer a": [
+          {
+            "tag": "A",
+            "text": "Company",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "500",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 48,
+              "y": 6231.375,
+              "width": 131,
+              "height": 24
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Career",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "500",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 48,
+              "y": 6263.375,
+              "width": 131,
+              "height": 24
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "link external",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "500",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 48,
+              "y": 6295.375,
+              "width": 131,
+              "height": 24
+            },
+            "padding": "0px",
+            "gap": "4px",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 753,
+      "fontsLoaded": true,
+      "items": {
+        "body": [
+          {
+            "tag": "BODY",
+            "text": "<iframe data-cookieconsent=\"statistics\" data-cookieblock-src=\"https://www.googletagmanager",
+            "classes": "bg-[size:100vw] bg-repeat-y relative overflow-x-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(255, 255, 255)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 753,
+              "height": 9192.5
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#intro": [
+          {
+            "tag": "DIV",
+            "text": "KraussMaffei Company Career Press Customer portal AHEAD-Blog Digital Solutions Industries ",
+            "classes": "w-full fixed top-0 z-50",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 753,
+              "height": 64
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#top-nav": [],
+        "#desktop-navigation": [],
+        "main": [
+          {
+            "tag": "MAIN",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "w-full overflow-hidden z-[9] mt-[60px] lg:mt-[124px] relative",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 60,
+              "width": 753,
+              "height": 7404.5
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".default-swiper": [
+          {
+            "tag": "DIV",
+            "text": "",
+            "classes": "default-swiper default-swiper-1 min-w-screen max-h-screen aspect-video md:aspect-[3/2] lg:aspect-[6/3] xl:aspect-[7/3] overflow-hidden relative w-screen 1 swiper-initialized swiper-horizontal swiper-backface-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 60,
+              "width": 753,
+              "height": 760
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#tech-icons": [
+          {
+            "tag": "DIV",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 sm:gap-4 py-2 sm:py-0",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "grid",
+            "rect": {
+              "x": 32,
+              "y": 820,
+              "width": 689,
+              "height": 153
+            },
+            "padding": "0px",
+            "gap": "16px",
+            "columns": "160.25px 160.25px 160.25px 160.25px",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".polygon-bg": [
+          {
+            "tag": "DIV",
+            "text": "Highlights FrontIQ Light Innovative headlights – manufactured using ColorForm The “FrontIQ",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 1397,
+              "width": 689,
+              "height": 480
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Unternehmen Pioneers for over 188 years Making a difference worldwide As one of the world’",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 left-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 3440.5,
+              "width": 689,
+              "height": 488
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Service portfolio Our service Shaping success together Individual challenges call for conv",
+            "classes": "lg:absolute bottom-16 lg:bottom-[unset] top-[unset] lg:top-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 5376.5,
+              "width": 689,
+              "height": 416
+            },
+            "padding": "24px 0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 30% 0px, 100% 12%)",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h2": [
+          {
+            "tag": "H2",
+            "text": "News & Events",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "36px",
+            "weight": "500",
+            "line": "40px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 2101,
+              "width": 689,
+              "height": 40
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Our solutions for your industry.",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "36px",
+            "weight": "500",
+            "line": "40px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 3928.5,
+              "width": 689,
+              "height": 40
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Marketplace",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "36px",
+            "weight": "500",
+            "line": "40px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 32,
+              "y": 5752.5,
+              "width": 689,
+              "height": 40
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h3": [
+          {
+            "tag": "H3",
+            "text": "Digital Transparency for Consistently High Quality",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "20px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 72,
+              "y": 2524.5,
+              "width": 254.5,
+              "height": 56
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "From Parsdorf to the U.S.",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "20px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 426.5,
+              "y": 2524.5,
+              "width": 254.5,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "Anniversary at KraussMaffei Corporation",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "20px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 781,
+              "y": 2524.5,
+              "width": 254.5,
+              "height": 56
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".square-button a": [
+          {
+            "tag": "A",
+            "text": "More about the technology",
+            "classes": "",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 96,
+              "y": 1755,
+              "width": 280.703125,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "AHEAD",
+            "classes": "cursor-pointer --active",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(255, 131, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 32,
+              "y": 2157,
+              "width": 102.65625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "cursor-pointer",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 150.65625,
+              "y": 2157,
+              "width": 91.640625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer footer": [
+          {
+            "tag": "FOOTER",
+            "text": "Company Career Press Customer portal Search Industries Plastics Machinery Service Worldwid",
+            "classes": "px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 lg:pt-16 pb-8 sm:pb-10 lg:pb-12 bg-[#F2F5F7] relative z-10 ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(242, 245, 247)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 7464.5,
+              "width": 753,
+              "height": 1728
+            },
+            "padding": "48px 24px 40px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer a": [
+          {
+            "tag": "A",
+            "text": "Company",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 56,
+              "y": 7544.5,
+              "width": 129.78125,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Career",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 56,
+              "y": 7596.5,
+              "width": 129.78125,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "link external",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 56,
+              "y": 7648.5,
+              "width": 129.78125,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "4px",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1425,
+      "fontsLoaded": true,
+      "items": {
+        "body": [
+          {
+            "tag": "BODY",
+            "text": "<iframe data-cookieconsent=\"statistics\" data-cookieblock-src=\"https://www.googletagmanager",
+            "classes": "bg-[size:100vw] bg-repeat-y relative overflow-x-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(255, 255, 255)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 8909.984375
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#intro": [
+          {
+            "tag": "DIV",
+            "text": "KraussMaffei Company Career Press Customer portal AHEAD-Blog Digital Solutions Industries ",
+            "classes": "w-full fixed top-0 z-50",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 201
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#top-nav": [
+          {
+            "tag": "NAV",
+            "text": "KraussMaffei Company Career Press Customer portal AHEAD-Blog Digital Solutions Industries ",
+            "classes": "w-full bg-brand-dark hidden lg:inline-flex gap-x-8 z-20 relative items-start justify-between text-white",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(2, 50, 90)",
+            "display": "flex",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1425,
+              "height": 124
+            },
+            "padding": "0px",
+            "gap": "normal 32px",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#desktop-navigation": [
+          {
+            "tag": "NAV",
+            "text": "Injection molding machinery Reaction process machinery Extrusion technology Automation Inj",
+            "classes": "bg-white w-full hidden lg:flex items-center -translate-y-full transition-transform duration-500 ease-in-out border-b border-solid border-brand-dark/[.1]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(255, 255, 255)",
+            "display": "flex",
+            "rect": {
+              "x": 0,
+              "y": 47,
+              "width": 1425,
+              "height": 77
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "matrix(1, 0, 0, 1, 0, -77)"
+          }
+        ],
+        "main": [
+          {
+            "tag": "MAIN",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "w-full overflow-hidden z-[9] mt-[60px] lg:mt-[124px] relative",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 124,
+              "width": 1425,
+              "height": 7025.984375
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".default-swiper": [
+          {
+            "tag": "DIV",
+            "text": "",
+            "classes": "default-swiper default-swiper-1 min-w-screen max-h-screen aspect-video md:aspect-[3/2] lg:aspect-[6/3] xl:aspect-[7/3] overflow-hidden relative w-screen 1 swiper-initialized swiper-horizontal swiper-backface-hidden",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 124,
+              "width": 1425,
+              "height": 580
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "#tech-icons": [
+          {
+            "tag": "DIV",
+            "text": "IMM Injection molding machinery RPM Reaction process machinery EXT Extrusion technology AU",
+            "classes": "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 sm:gap-4 py-2 sm:py-0",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "grid",
+            "rect": {
+              "x": 184.5,
+              "y": 704,
+              "width": 1056,
+              "height": 194
+            },
+            "padding": "0px",
+            "gap": "16px",
+            "columns": "252px 252px 252px 252px",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".polygon-bg": [
+          {
+            "tag": "DIV",
+            "text": "Highlights FrontIQ Light Innovative headlights – manufactured using ColorForm The “FrontIQ",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(2, 50, 90, 0.9)",
+            "display": "block",
+            "rect": {
+              "x": 550.5,
+              "y": 1136,
+              "width": 770,
+              "height": 512
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(0px 90%, 10% 100%, 100% 100%, 100% 5%, 95% 0px, 5% 15%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Unternehmen Pioneers for over 188 years Making a difference worldwide As one of the world’",
+            "classes": "lg:absolute bottom-16 md:bottom-44 lg:bottom-0 lg:bottom-0 left-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(2, 50, 90, 0.9)",
+            "display": "block",
+            "rect": {
+              "x": 104.5,
+              "y": 2822.875,
+              "width": 770,
+              "height": 520
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(100% 100%, 0px 100%, 0px 5%, 5% 0px, 95% 20%)",
+            "transform": "none"
+          },
+          {
+            "tag": "DIV",
+            "text": "Service portfolio Our service Shaping success together Individual challenges call for conv",
+            "classes": "lg:absolute bottom-16 lg:bottom-[unset] top-[unset] lg:top-0 right-0 bg-brand-dark lg:bg-opacity-90 text-white polygon-bg w-full lg:max-w-[770px] mt-0 lg:mt-0 relative py-6 lg:py-0 min-h-[180px]",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(2, 50, 90, 0.9)",
+            "display": "block",
+            "rect": {
+              "x": 550.5,
+              "y": 4525.984375,
+              "width": 770,
+              "height": 448
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "polygon(0px 0px, 100% 0px, 100% 95%, 95% 100%, 5% 80%)",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h2": [
+          {
+            "tag": "H2",
+            "text": "News & Events",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "48px",
+            "weight": "500",
+            "line": "48px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 184.5,
+              "y": 1793,
+              "width": 333.703125,
+              "height": 48
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Our solutions for your industry.",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "48px",
+            "weight": "500",
+            "line": "48px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 184.5,
+              "y": 3613.984375,
+              "width": 1056,
+              "height": 48
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H2",
+            "text": "Marketplace",
+            "classes": "break-words sm:break-normal font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl mb-2.5",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "48px",
+            "weight": "500",
+            "line": "48px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 184.5,
+              "y": 5437.984375,
+              "width": 815.03125,
+              "height": 48
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".main-content-grid h3": [
+          {
+            "tag": "H3",
+            "text": "Digital Transparency for Consistently High Quality",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 224.5,
+              "y": 2169.984375,
+              "width": 258.65625,
+              "height": 96
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "From Parsdorf to the U.S.",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 583.15625,
+              "y": 2169.984375,
+              "width": 258.65625,
+              "height": 64
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "H3",
+            "text": "Anniversary at KraussMaffei Corporation",
+            "classes": "font-medium text-lg sm:text-xl lg:text-2xl mb-2 sm:mb-3",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "24px",
+            "weight": "500",
+            "line": "32px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 941.8125,
+              "y": 2169.984375,
+              "width": 258.65625,
+              "height": 96
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        ".square-button a": [
+          {
+            "tag": "A",
+            "text": "More about the technology",
+            "classes": "",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 662.5,
+              "y": 1550,
+              "width": 280.703125,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "AHEAD",
+            "classes": "cursor-pointer --active",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 915.859375,
+              "y": 1792,
+              "width": 102.65625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "cursor-pointer",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "300",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 1034.515625,
+              "y": 1792,
+              "width": 91.640625,
+              "height": 50
+            },
+            "padding": "12px 24px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer footer": [
+          {
+            "tag": "FOOTER",
+            "text": "Company Career Press Customer portal Search Industries Plastics Machinery Service Worldwid",
+            "classes": "px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 lg:pt-16 pb-8 sm:pb-10 lg:pb-12 bg-[#F2F5F7] relative z-10 ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "16px",
+            "weight": "400",
+            "line": "24px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgb(242, 245, 247)",
+            "display": "block",
+            "rect": {
+              "x": 0,
+              "y": 7149.984375,
+              "width": 1425,
+              "height": 1760
+            },
+            "padding": "64px 32px 48px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ],
+        "footer a": [
+          {
+            "tag": "A",
+            "text": "Company",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 104.5,
+              "y": 7213.984375,
+              "width": 157.21875,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Career",
+            "classes": " ",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "block",
+            "rect": {
+              "x": 104.5,
+              "y": 7265.984375,
+              "width": 157.21875,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "normal",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          },
+          {
+            "tag": "A",
+            "text": "Press",
+            "classes": "link external",
+            "font": "DINPro, Helvetica, Arial, sans-serif",
+            "size": "18px",
+            "weight": "500",
+            "line": "28px",
+            "tracking": "normal",
+            "color": "rgb(2, 50, 90)",
+            "background": "rgba(0, 0, 0, 0)",
+            "display": "flex",
+            "rect": {
+              "x": 104.5,
+              "y": 7317.984375,
+              "width": 157.21875,
+              "height": 28
+            },
+            "padding": "0px",
+            "gap": "4px",
+            "columns": "none",
+            "clip": "none",
+            "transform": "none"
+          }
+        ]
+      }
+    }
+  ],
+  "details": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sliders": [
+        {
+          "initialized": true,
+          "slidesPerView": 1,
+          "loop": false,
+          "speed": 500,
+          "autoplay": 5000,
+          "slideWidth": 326
+        },
+        {
+          "initialized": true,
+          "slidesPerView": 1,
+          "loop": false,
+          "speed": 500,
+          "autoplay": 5000,
+          "slideWidth": 0
+        }
+      ],
+      "footer": {
+        "x": 0,
+        "y": 6175.375,
+        "width": 390,
+        "height": 864,
+        "scale": 1,
+        "padding": "32px 16px",
+        "bg": "rgb(242, 245, 247)"
+      },
+      "menu": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        "visibleLinks": [
+          {
+            "text": "",
+            "size": "16px",
+            "weight": "400"
+          },
+          {
+            "text": "",
+            "size": "16px",
+            "weight": "400"
+          },
+          {
+            "text": "",
+            "size": "16px",
+            "weight": "400"
+          },
+          {
+            "text": "",
+            "size": "16px",
+            "weight": "400"
+          },
+          {
+            "text": "",
+            "size": "16px",
+            "weight": "400"
+          },
+          {
+            "text": "Company",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "Career",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "Press",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "Customer portal",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "AHEAD-Blog",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "Digital Solutions",
+            "size": "18px",
+            "weight": "400"
+          },
+          {
+            "text": "Industries",
+            "size": "18px",
+            "weight": "400"
+          }
+        ]
+      },
+      "product": {
+        "title": "PX series (500 - 4,000 kN)",
+        "font": "DINPro, Helvetica, Arial, sans-serif",
+        "size": "30px",
+        "line": "36px",
+        "weight": "500",
+        "color": "rgb(2, 50, 90)",
+        "rect": {
+          "x": 16,
+          "y": 247.5,
+          "width": 358,
+          "height": 36
+        },
+        "documentWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "sliders": [
+        {
+          "initialized": true,
+          "slidesPerView": 3,
+          "loop": false,
+          "speed": 500,
+          "autoplay": 5000,
+          "slideWidth": 338.65625
+        },
+        {
+          "initialized": true,
+          "slidesPerView": 3,
+          "loop": false,
+          "speed": 500,
+          "autoplay": 5000,
+          "slideWidth": 0
+        }
+      ],
+      "hover": {
+        "color": "rgb(2, 50, 90)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "before": "matrix(0, 0, 0, 1, 0, 0)"
+      },
+      "footer": {
+        "x": 0,
+        "y": 6494.859375,
+        "width": 1425,
+        "height": 416,
+        "scale": 1,
+        "padding": "64px 32px 48px",
+        "bg": "rgb(242, 245, 247)"
+      },
+      "product": {
+        "title": "PX series (500 - 4,000 kN)",
+        "font": "DINPro, Helvetica, Arial, sans-serif",
+        "size": "60px",
+        "line": "60px",
+        "weight": "500",
+        "color": "rgb(2, 50, 90)",
+        "rect": {
+          "x": 104.5,
+          "y": 324,
+          "width": 1216,
+          "height": 60
+        },
+        "documentWidth": 1425,
+        "innerWidth": 1440
+      }
+    }
+  ],
+  "limits": [
+    "No REA Evidence record produced.",
+    "Video did not render a frame in the captured headless sessions; readyState 0 and aborted media requests were observed.",
+    "Actual autoplay advancement, complete keyboard/focus behavior, touch gestures and reduced-motion coverage were not exhaustively tested.",
+    "Footer-only screenshots are excluded because the fixed header overlaid part of the captured clip."
+  ]
+}

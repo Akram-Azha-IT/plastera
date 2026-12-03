@@ -57,11 +57,11 @@ export default async function Page({
               </div>
               <div>
                 <dt>Entraînement</dt>
-                <dd>Tout-électrique</dd>
+                <dd>Entièrement électrique</dd>
               </div>
               <div>
                 <dt>Commande</dt>
-                <dd>INJECTVISOR-V70</dd>
+                <dd>INJECTVISOR V70</dd>
               </div>
               <div>
                 <dt>Configuration</dt>
@@ -91,8 +91,8 @@ export default async function Page({
             se définit avec votre procédé.
           </h2>
           <p>
-            Communiquez les dimensions de votre moule, le poids de la pièce, le
-            polymère utilisé et la cadence visée. Notre équipe définit avec vous
+            Communiquez les dimensions de votre moule, la masse des pièces, le
+            nombre d’empreintes, la matière et le temps de cycle visé. Notre équipe définit avec vous
             la presse, l’unité d’injection et les options pour votre production.
           </p>
         </div>

@@ -1,523 +1,351 @@
-.hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background: #fbf3ef;
-}
-.heroImage {
-  object-fit: cover;
-  object-position: 72% center;
-  z-index: -2;
-}
-.heroVeil {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    90deg,
-    rgba(254, 250, 248, 0.97) 0%,
-    rgba(254, 250, 248, 0.92) 30%,
-    rgba(254, 250, 248, 0.35) 65%,
-    rgba(254, 250, 248, 0.08)
-  );
-}
-.heroInner {
-  min-height: 590px;
-  display: flex;
-  align-items: center;
-}
-.heroCopy {
-  max-width: 760px;
-  padding: 85px 0;
-  animation: arrive 0.85s ease both;
-}
-.heroCopy :global(.eyebrow) {
-  color: var(--muted);
-}
-.heroCopy h1 {
-  font-size: var(--text-hero);
-  margin: 26px 0;
-  letter-spacing: var(--tracking-display);
-  font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
-  line-height: 1.12;
-}
-.heroCopy h1 span {
-  color: var(--accent-ink);
-}
-.heroCopy > p {
-  max-width: 425px;
-  font-size: var(--text-body);
-  color: var(--muted);
-}
-.heroAction {
-  display: inline-flex;
-  align-items: center;
-  gap: 30px;
-  min-height: 50px;
-  margin-top: 30px;
-  padding: 15px 22px;
-  background: var(--accent);
-  color: white;
-  font-size: var(--text-action);
-  transition: background 0.2s;
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-}
-.heroAction:hover {
-  background: var(--accent-ink);
-}
 .content {
-  padding-top: 70px;
-  padding-bottom: 80px;
+  padding-bottom: 48px;
 }
-
 .explorer {
-  scroll-margin-top: 110px;
+  --material-scroll-offset: 160px;
+  min-width: 0;
 }
-.explorerHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 35px;
-  margin-bottom: 28px;
+.intro {
+  max-width: 800px;
+  margin-bottom: 24px;
 }
-.explorerHeader h2 {
+.intro :global(.eyebrow) {
+  color: var(--secondary);
+}
+.intro h2 {
+  margin: 12px 0 16px;
   font-size: var(--text-section);
-  margin-top: 20px;
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-  line-height: 1.12;
+  line-height: 1.2;
+  font-weight: 500;
 }
-.explorerHeader h2 span {
-  color: var(--accent-ink);
-}
-.explorerHeader > p {
-  max-width: 330px;
-  font-size: var(--text-body);
-}
-.familyLinks {
-  display: flex;
-  gap: 25px;
-  margin-bottom: 48px;
-}
-.familyLinks a {
-  display: inline-flex;
-  align-items: center;
-  gap: 24px;
-  min-height: 46px;
-  font-size: var(--text-action);
-  color: var(--muted);
-  border-bottom: 1px solid var(--line);
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-}
-.familyLinks a:hover {
-  color: var(--accent-ink);
-  border-color: var(--accent-ink);
-}
-.family {
-  margin-bottom: 80px;
-  scroll-margin-top: 110px;
-  min-width: 0;
-}
-.familyHeader {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 28px;
-  margin-bottom: 20px;
-}
-.familyHeader :global(.eyebrow) {
-  color: var(--muted);
-}
-.familyHeader h3 {
-  font-size: var(--text-heading);
-  line-height: 1.12;
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  margin-top: 12px;
-  font-family: var(--font-display);
-  text-transform: uppercase;
-}
-.materialIndex {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 18px;
-  margin-bottom: 16px;
-}
-.materialIndex a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  min-width: 44px;
-  justify-content: center;
-  font-size: var(--text-action);
-  color: var(--muted);
-  border-bottom: 2px solid transparent;
-  transition:
-    color 0.25s,
-    border-color 0.25s;
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-}
-.materialIndex a[aria-current="true"] {
-  color: var(--accent-ink);
-  border-color: var(--accent-ink);
-}
-.rail {
-  position: relative;
-  display: flex;
-  gap: 22px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  overscroll-behavior-x: contain;
-  scrollbar-width: none;
-  padding: 5px 3px 12px;
-  cursor: grab;
-  isolation: isolate;
-}
-.rail::-webkit-scrollbar {
-  display: none;
-}
-.rail[data-dragging="true"] {
-  scroll-snap-type: none;
-  cursor: grabbing;
-  user-select: none;
-}
-.rail:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
-}
-.materialCard {
-  flex: 0 0 calc(50% - 22px);
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  scroll-snap-align: start;
-  scroll-margin-top: 115px;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-}
-.cardArt {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  height: 270px;
-  flex-shrink: 0;
-  background: #fdf2ed;
-}
-.artPhoto {
-  position: absolute;
-  inset: -7%;
-  z-index: -2;
-  will-change: transform;
-  pointer-events: none;
-}
-.artImage {
-  object-fit: cover;
-  transition: transform 0.8s cubic-bezier(0.2, 0.6, 0.3, 1);
-}
-.artVeil {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    90deg,
-    rgba(254, 243, 238, 0.88),
-    rgba(254, 243, 238, 0.05) 90%
-  );
-}
-.artCode {
-  position: absolute;
-  left: 35px;
-  bottom: 18px;
-  font-size: clamp(90px, 10vw, 150px);
-  font-weight: 400;
-  line-height: 0.85;
-  letter-spacing: var(--tracking-display);
-  color: var(--accent-ink);
-  font-family: var(--font-display);
-  text-transform: uppercase;
-}
-.artCode > span {
-  display: block;
-}
-.artCode[data-paired="true"] {
-  font-size: clamp(48px, 5vw, 75px);
-  line-height: 0.9;
-  bottom: 25px;
-}
-.artCode[data-paired="true"] > span + span {
-  margin-top: 4px;
-}
-.artCaption {
-  position: absolute;
-  right: 17px;
-  bottom: auto;
-  font-size: var(--text-caption);
-  letter-spacing: 0.04em;
-  color: var(--muted);
-  top: 16px;
-}
-.cardCopy {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  padding: 26px 30px 14px;
-}
-.grade {
-  display: block;
-  font-size: var(--text-caption);
-  color: var(--muted);
-  margin-bottom: 12px;
+.intro > p {
+  max-width: 640px;
+  font-size: 16px;
   line-height: 1.5;
 }
-.cardCopy h4 {
-  font-size: var(--text-card);
-  line-height: 1.12;
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  margin-bottom: 14px;
-  font-family: var(--font-display);
-  text-transform: uppercase;
+.familyNav {
+  position: sticky;
+  top: 72px;
+  z-index: 15;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  padding: 8px 0;
+  margin-bottom: 8px;
+  background: rgb(255 255 255 / 97%);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
 }
-.cardCopy > p {
-  font-size: var(--text-body);
-  line-height: 1.7;
+.familyNav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.familyNav a[aria-current="location"] {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.familyNav a:hover {
+  color: var(--secondary);
+}
+.family {
+  padding-block: 28px 32px;
+  scroll-margin-top: calc(var(--material-scroll-offset) - var(--page-scroll-padding, 100px));
+}
+.familyHeader {
   margin-bottom: 20px;
 }
-.cardQuote {
-  margin-top: auto;
+.familyHeader h3 {
+  margin-bottom: 8px;
+  font-size: var(--text-heading);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.familyHeader p {
+  max-width: 540px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.materialGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.materialCard {
+  min-width: 0;
+  scroll-margin-top: calc(var(--material-scroll-offset) - var(--page-scroll-padding, 100px));
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.cardLink {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 156px;
+  height: 100%;
+  padding: 16px 14px 12px;
+  overflow: hidden;
+  transition:
+    background-color 0.3s,
+    transform 0.3s;
+}
+.cardLink::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: var(--accent);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s;
+}
+.code {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--secondary);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.code[data-paired="true"] {
+  font-size: clamp(20px, 5.5vw, 28px);
+}
+.cardLink h4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.types {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 18px;
+}
+.cardAction {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  min-height: 52px;
-  font-size: var(--text-action);
-  border-top: 1px solid var(--line);
-  color: var(--accent-ink);
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
+  gap: 12px;
+  padding-top: 16px;
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 20px;
 }
-.cardQuote svg {
+.cardAction svg {
+  color: var(--accent);
+  flex-shrink: 0;
   transition: transform 0.3s;
 }
-.cardQuote:hover svg {
-  transform: translate(3px, -3px);
+.cardLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
 }
-.family[data-tone="blue"] .materialCard {
-  background: var(--night);
-  border-color: var(--night);
-  color: white;
+.materialCard:focus-within {
+  opacity: 1 !important;
+  transform: none !important;
 }
-.family[data-tone="blue"] .cardArt {
-  background: var(--night);
+.materialCard[data-selected="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
 }
-.family[data-tone="blue"] .artVeil {
-  background: linear-gradient(90deg, #08182be6, #08182b55 70%, #08182b10);
+.family[data-tone="technical"] {
+  padding-inline: var(--page-gutter);
+  margin-inline: calc(-1 * var(--page-gutter));
+  background: var(--surface);
 }
-.family[data-tone="blue"] .artCode {
-  color: #fff;
+.project {
+  display: grid;
+  gap: 24px;
+  padding-top: 32px;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
 }
-.family[data-tone="blue"] .artCaption {
-  color: #f2ddd3;
+.project :global(.eyebrow) {
+  color: var(--secondary);
 }
-.family[data-tone="blue"] .grade {
-  color: #ff9b6b;
+.project h2 {
+  max-width: 600px;
+  margin: 12px 0 16px;
+  font-size: var(--text-heading);
+  line-height: 1.2;
 }
-.family[data-tone="blue"] .cardCopy > p {
-  color: #dbe3ec;
+.project p {
+  max-width: 640px;
+  font-size: 16px;
+  line-height: 1.5;
 }
-.family[data-tone="blue"] .cardQuote {
-  color: #ffe8dc;
-  border-color: #365074;
+.project :global(.button) {
+  justify-self: start;
+  gap: 16px;
+  font-size: 15px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .materialCard:hover .artImage {
-    transform: scale(1.06);
+  .cardLink:hover {
+    background: var(--accent-soft);
+    transform: translateY(-3px);
+  }
+  .cardLink:hover::after {
+    transform: scaleX(1);
+  }
+  .cardLink:hover .cardAction svg {
+    transform: translate(2px, -2px);
   }
 }
-@keyframes arrive {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@media (max-width: 1000px) {
-  .cardArt {
-    height: 235px;
-  }
-  .cardCopy {
-    padding: 24px 22px 12px;
-  }
-}
-@media (max-width: 800px) {
-  .heroInner {
-    min-height: 420px;
-  }
-  .heroCopy {
-    padding: 48px 0 70px;
-  }
-  .heroCopy > p {
-    max-width: 350px;
-    font-size: var(--text-body);
-  }
-  .heroVeil {
-    background: linear-gradient(
-      90deg,
-      rgba(254, 250, 248, 0.95),
-      rgba(254, 250, 248, 0.78) 50%,
-      rgba(254, 250, 248, 0.3)
-    );
-  }
+@media (min-width: 640px) {
   .content {
-    padding-top: 40px;
-    padding-bottom: 45px;
+    padding-bottom: 64px;
   }
-  .explorerHeader {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
+  .intro {
+    margin-bottom: 32px;
   }
-  .explorerHeader h2 {
-    margin-top: 15px;
+  .intro > p {
+    font-size: 18px;
   }
-  .explorerHeader > p {
-    max-width: 420px;
+  .familyNav {
+    display: flex;
+    gap: 24px;
   }
-  .familyLinks {
-    margin-bottom: 35px;
+  .familyNav a {
+    min-width: 160px;
+    justify-content: flex-start;
   }
   .family {
-    margin-bottom: 50px;
+    padding-block: 36px 40px;
   }
-  .familyHeader {
-    align-items: center;
+  .materialGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
   }
-  .familyHeader h3 {
-    max-width: 240px;
+  .cardLink {
+    padding: 20px;
+    min-height: 180px;
   }
-  .materialIndex {
-    gap: 0 14px;
-    margin-bottom: 12px;
+  .cardLink h4 {
+    font-size: 17px;
   }
-  .rail {
-    gap: 14px;
+  .code {
+    font-size: 36px;
   }
-  .materialCard {
-    flex-basis: 88%;
-    border-radius: 10px;
+  .code[data-paired="true"] {
+    font-size: 28px;
   }
-  .cardArt {
-    height: 200px;
-  }
-  .artCode {
-    font-size: 116px;
-    left: 25px;
-    bottom: 16px;
-  }
-  .artCode[data-paired="true"] {
-    font-size: 62px;
-    bottom: 22px;
-  }
-  .cardCopy {
-    padding: 23px 23px 10px;
+  .types {
+    font-size: 13px;
+    line-height: 20px;
   }
 }
-@media (max-width: 480px) {
-  .heroInner {
-    min-height: 400px;
-    align-items: flex-start;
+@media (min-width: 1024px) {
+  .content {
+    padding-bottom: 80px;
   }
-  .heroCopy {
-    padding: 36px 0 65px;
+  .intro {
+    margin-bottom: 40px;
   }
-  .heroCopy h1 {
-    margin: 20px 0;
-  }
-  .heroCopy > p {
-    max-width: 285px;
-    font-size: var(--text-body);
-  }
-  .heroCopy :global(.eyebrow) {
-    font-size: var(--text-label);
-  }
-  .heroImage {
-    object-position: 70% bottom;
-  }
-  .heroVeil {
-    background: linear-gradient(
-      180deg,
-      rgba(254, 250, 248, 0.98),
-      rgba(254, 250, 248, 0.92) 30%,
-      rgba(254, 250, 248, 0.64) 62%,
-      rgba(254, 250, 248, 0.04)
-    );
-  }
-  .heroAction {
-    margin-top: 24px;
+  .familyNav {
+    top: 88px;
   }
   .familyHeader {
-    align-items: flex-end;
-    gap: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 24px;
   }
   .familyHeader h3 {
-    max-width: 180px;
+    margin: 0;
   }
-  .familyHeader :global(.eyebrow) {
-    font-size: var(--text-label);
+  .familyHeader p {
+    max-width: 400px;
+    font-size: 16px;
   }
-  .cardArt {
-    height: 175px;
+  .family[data-tone="essential"] .materialGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .artCode {
-    font-size: 100px;
-    left: 20px;
+  .family[data-tone="technical"] .materialGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .artCode[data-paired="true"] {
-    font-size: 52px;
+  .cardLink {
+    min-height: 190px;
+    padding: 24px;
   }
-  .cardCopy {
-    padding: 20px 20px 8px;
+  .cardLink h4 {
+    font-size: 18px;
+    line-height: 24px;
   }
-  .artCaption {
-    right: 12px;
-    bottom: auto;
-    top: 16px;
+  .code {
+    font-size: 40px;
+  }
+  .code[data-paired="true"] {
+    font-size: 32px;
+  }
+  .project {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 48px;
+    padding-top: 40px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .heroCopy {
-    animation: none;
+  .familyNav a,
+  .cardLink,
+  .cardLink::after,
+  .cardAction svg {
+    transition: none;
+  }
+  .cardLink:hover {
+    transform: none;
   }
 }
 
-.familyLinks {
-  flex-wrap: wrap;
-  gap: 12px 25px;
+.familyHeader h3:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
 }
-.familyLinks a {
-  min-width: 0;
+@media (min-width: 375px) and (max-width: 639px) {
+  .family[data-tone="technical"] .materialGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .family[data-tone="technical"] .cardLink {
+    min-height: 148px;
+    padding: 14px 10px 12px;
+  }
+  .family[data-tone="technical"] .code {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  .family[data-tone="technical"] .code[data-paired="true"] {
+    font-size: 18px;
+    line-height: 22px;
+  }
+  .family[data-tone="technical"] .cardLink h4 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .family[data-tone="technical"] .cardAction {
+    font-size: 12px;
+    line-height: 18px;
+    padding-top: 12px;
+    gap: 8px;
+  }
 }
-.familyHeader > div:first-child {
-  min-width: 0;
+@media (min-width: 1024px) {
+  .explorer {
+    --material-scroll-offset: 176px;
+  }
 }

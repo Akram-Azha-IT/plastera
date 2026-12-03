@@ -35,7 +35,7 @@ test("partial search finds the model without requiring its series", () =>
 test("format and model search are combined", () =>
   assert.equal(
     models(
-      filterInjectionGroups(injectionModelGroups, "EC230", "Formats compacts"),
+      filterInjectionGroups(injectionModelGroups, "EC650", "Petit tonnage"),
     ).length,
     0,
   ));
@@ -43,10 +43,10 @@ test("format filters return only their group", () => {
   const filtered = filterInjectionGroups(
     injectionModelGroups,
     "",
-    "Formats compacts",
+    "Petit tonnage",
   );
   assert.equal(filtered.length, 1);
-  assert.equal(filtered[0].models.length, 4);
+  assert.equal(filtered[0].models.length, 7);
   assert.ok(filtered[0].models.includes("EC30SXII"));
 });
 test("unknown models return an empty result", () =>
@@ -62,4 +62,18 @@ test("searching does not mutate the catalog", () => {
 test("normalization tolerates accents and empty input", () => {
   assert.equal(normalizeModelQuery("é c 230"), "EC230");
   assert.equal(normalizeModelQuery(""), "");
+});
+
+// Source: Shibaura Machine EC-SXIII LINE UP, reviewed 2026-12-03.
+test("tonnage groups follow the manufacturer's international lineup", () => {
+  const expected = [
+    ["Petit tonnage", ["EC30SXII", "EC50SXIII", "EC75SXIII", "EC100SXIII", "EC130SXIII", "EC180SXIII", "EC230SXIII"]],
+    ["Moyen tonnage", ["EC280SXIII", "EC350SXIII", "EC450SXIII", "EC550SXIII"]],
+    ["Fort tonnage", ["EC650SXIII", "EC850SXIII", "EC1000SXIII"]],
+    ["Très fort tonnage", ["EC1300SXIII", "EC1300SXIIIW", "EC1600SXIII", "EC1600SXIIIW", "EC1800SXIII", "EC2500SXIII", "EC3000SXIII"]],
+  ];
+  for (const [label, references] of expected) {
+    assert.deepEqual(injectionModelGroups.find(group => group.label === label)?.models, references);
+  }
+  assert.equal(new Set(models(injectionModelGroups)).size, 21);
 });

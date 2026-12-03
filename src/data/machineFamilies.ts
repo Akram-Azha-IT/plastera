@@ -1,61 +1,61 @@
 export const machineFamilies = [
   {
     slug: "injection-plastique",
-    title: "Injection plastique",
+    title: "Moulage par injection",
     shortTitle: "Injection",
     image: "/images/shibaura-injection.jpg",
-    alt: "Outillage d’injection plastique Shibaura Machine",
+    alt: "Outillage de moulage par injection Shibaura Machine",
     intro: "Transformer le polymère en pièce finie.",
     description:
-      "Des presses à injecter tout-électriques pour la production de pièces techniques, d’emballages et de biens de consommation.",
+      "Des presses à injecter entièrement électriques pour la production de pièces techniques, d’emballages et de biens de consommation.",
     source: "https://shibaura-machine.com/injection-molding-machines/",
     sourceLabel: "Gamme injection Shibaura Machine",
     ranges: [
       {
-        name: "Presses tout-électriques EC-SXIII",
+        name: "Presses entièrement électriques EC-SXIII",
         description:
-          "Une gamme couvrant plusieurs formats de production. Le modèle et l’unité d’injection se définissent selon la pièce, la matière et le moule.",
+          "Des presses définies par leur force de fermeture et leur unité d’injection. Le choix tient compte de la matière, du moule et des pièces à produire.",
       },
       {
-        name: "Commande INJECTVISOR-V70",
+        name: "Commande INJECTVISOR V70",
         description:
-          "Une interface de pilotage pour le réglage et le suivi du procédé d’injection.",
+          "Un système de commande pour le réglage des paramètres de moulage et le suivi de la production.",
       },
     ],
     needs:
-      "Matière utilisée, poids et géométrie de la pièce, dimensions du moule et cadence visée.",
+      "Matière, masse et géométrie des pièces, nombre d’empreintes, dimensions du moule et temps de cycle visé.",
   },
   {
     slug: "fonderie-sous-pression",
-    title: "Fonderie sous pression",
+    title: "Moulage sous pression",
     shortTitle: "Fonderie",
     image: "/images/shibaura-die-casting.jpg",
     alt: "Équipement de fonderie sous pression Shibaura Machine",
     intro: "Donner forme aux alliages métalliques.",
     description:
-      "Des machines de fonderie sous pression à chambre froide pour les projets de pièces en aluminium et en magnésium.",
+      "Des machines à couler sous pression à chambre froide pour la production de pièces en alliages d’aluminium ou de magnésium.",
     source: "https://shibaura-machine.com/die-casting-machines/",
     sourceLabel: "Gamme fonderie Shibaura Machine",
     ranges: [
       {
-        name: "Petits formats",
+        name: "Machines de petit tonnage",
         description:
-          "Des presses de fonderie sous pression pour la production de pièces de dimensions réduites.",
+          "Des machines à couler sous pression pour les applications de petit tonnage.",
       },
       {
-        name: "Formats intermédiaires",
+        name: "Machines de moyen tonnage",
         description:
-          "Des presses configurées pour votre pièce, votre alliage et vos conditions de production.",
+          "Des machines à couler sous pression sélectionnées selon l’alliage, le moule et les exigences de production.",
       },
       {
-        name: "Grands formats",
+        name: "Machines de fort tonnage",
         description:
-          "Des solutions pour les projets nécessitant une capacité de fermeture et un volume d’injection plus importants.",
+          "Des solutions pour les projets nécessitant une force de fermeture et un volume d’injection plus importants.",
       },
       {
         name: "Série E",
         description:
-          "Les machines de fonderie sous pression de la série E pour vos applications industrielles.",
+          "Les machines à couler sous pression de la série E pour vos applications industrielles.",
       },
     ],
     needs:
@@ -79,7 +79,7 @@ export const machineFamilies = [
           "Des aléseuses horizontales pour l’alésage et l’usinage de vos pièces industrielles.",
       },
       {
-        name: "Tours et aléseuses verticaux",
+        name: "Tours verticaux",
         description:
           "Une architecture verticale pour vos opérations de tournage et d’alésage.",
       },
@@ -122,7 +122,7 @@ export const machineFamilies = [
       {
         name: "Robots à six axes",
         description:
-          "Une architecture polyarticulée pour les tâches nécessitant une liberté d’orientation du mouvement.",
+          "Des robots polyarticulés à six axes pour la manutention, l’assemblage et le chargement de machines.",
       },
       {
         name: "Robots cartésiens",
@@ -141,39 +141,19 @@ export const injectionLineupSource =
   "https://www.shibaura-machine.co.jp/en/product/shashutsu/lineup/ecsx3/";
 export const injectionModelGroups = [
   {
-    label: "Formats compacts",
-    models: ["EC30SXII", "EC50SXIII", "EC75SXIII", "EC100SXIII"],
+    label: "Petit tonnage",
+    models: ["EC30SXII", "EC50SXIII", "EC75SXIII", "EC100SXIII", "EC130SXIII", "EC180SXIII", "EC230SXIII"],
   },
   {
-    label: "Formats intermédiaires",
-    models: [
-      "EC130SXIII",
-      "EC180SXIII",
-      "EC230SXIII",
-      "EC280SXIII",
-      "EC350SXIII",
-    ],
+    label: "Moyen tonnage",
+    models: ["EC280SXIII", "EC350SXIII", "EC450SXIII", "EC550SXIII"],
   },
   {
-    label: "Grands formats",
-    models: [
-      "EC450SXIII",
-      "EC550SXIII",
-      "EC650SXIII",
-      "EC850SXIII",
-      "EC1000SXIII",
-      "EC1300SXIII",
-    ],
+    label: "Fort tonnage",
+    models: ["EC650SXIII", "EC850SXIII", "EC1000SXIII"],
   },
   {
-    label: "Très grands formats",
-    models: [
-      "EC1300SXIIIW",
-      "EC1600SXIII",
-      "EC1600SXIIIW",
-      "EC1800SXIII",
-      "EC2500SXIII",
-      "EC3000SXIII",
-    ],
+    label: "Très fort tonnage",
+    models: ["EC1300SXIII", "EC1300SXIIIW", "EC1600SXIII", "EC1600SXIIIW", "EC1800SXIII", "EC2500SXIII", "EC3000SXIII"],
   },
 ];

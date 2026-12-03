@@ -208,7 +208,7 @@ export default function MachineCatalog() {
                 </div>
               </label>
               <label className={s.selectLabel}>
-                <span>Format de presse</span>
+                <span>Tonnage de presse</span>
                 <div>
                   <SlidersHorizontal size={17} aria-hidden="true" />
                   <select
@@ -218,7 +218,7 @@ export default function MachineCatalog() {
                     }
                     aria-controls={id + "-models"}
                   >
-                    <option value="all">Tous les formats</option>
+                    <option value="all">Tous les tonnages</option>
                     {injectionModelGroups.map((group) => (
                       <option key={group.label} value={group.label}>
                         {group.label}
@@ -290,7 +290,7 @@ export default function MachineCatalog() {
                   <h4>Essayez une autre recherche</h4>
                   <p>
                     Utilisez une référence comme EC230 ou consultez tous les
-                    formats.
+                    tonnages.
                   </p>
                   <button
                     type="button"

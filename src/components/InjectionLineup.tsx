@@ -12,9 +12,9 @@ export default function InjectionLineup() {
         <div>
           <span className="eyebrow">La gamme injection Shibaura Machine</span>
           <h2>
-            Du format compact
+            Du petit tonnage
             <br />
-            aux grandes pièces.
+            au très fort tonnage.
           </h2>
         </div>
         <p>

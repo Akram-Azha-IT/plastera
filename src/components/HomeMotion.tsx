@@ -71,7 +71,7 @@ export default function HomeMotion({
                 .from(card, {
                   y: mobile ? 16 : 32,
                   opacity: 0,
-                  clipPath: "inset(10% 0 0 0 round 8px)",
+                  clipPath: "inset(5% 0 0 0)",
                   duration: 0.85,
                   ease: "power3.out",
                 })
@@ -99,38 +99,6 @@ export default function HomeMotion({
             "[data-material-aperture]",
           );
           if (aperture) {
-            gsap.fromTo(
-              aperture.querySelector("[data-aperture-media]"),
-              {
-                clipPath: mobile
-                  ? "inset(8% 10% round 70px)"
-                  : "inset(10% 24% round 180px)",
-              },
-              {
-                clipPath: "inset(0% 0% round 0px)",
-                ease: "power2.out",
-                scrollTrigger: {
-                  trigger: aperture,
-                  start: "top 92%",
-                  end: "top 22%",
-                  scrub: 0.45,
-                },
-              },
-            );
-            gsap.fromTo(
-              aperture.querySelector("img"),
-              { scale: 1.15 },
-              {
-                scale: 1,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: aperture,
-                  start: "top bottom",
-                  end: "bottom top",
-                  scrub: 0.5,
-                },
-              },
-            );
             gsap.from(aperture.querySelector("[data-aperture-copy]"), {
               y: 28,
               opacity: 0,

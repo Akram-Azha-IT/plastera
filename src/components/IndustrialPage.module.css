@@ -4,267 +4,185 @@
 .hero {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
-  background: #101f39;
   color: #fff;
+  background: var(--night);
+  overflow: hidden;
 }
 .heroMedia {
   position: absolute;
-  inset: 0;
-  z-index: -3;
+  inset: 0 0 auto;
+  height: 250px;
+  z-index: -2;
   overflow: hidden;
 }
 .heroImage {
   object-fit: cover;
-  object-position: var(--hero-focal);
+  object-position: var(--hero-mobile-focal);
 }
 .heroVeil {
   position: absolute;
   inset: 0;
-  z-index: -2;
-  background:
-    linear-gradient(
-      90deg,
-      rgba(8, 21, 43, 0.97),
-      rgba(8, 21, 43, 0.83) 48%,
-      rgba(8, 21, 43, 0.3)
-    ),
-    linear-gradient(0deg, rgba(8, 21, 43, 0.4), transparent 50%);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(0deg, transparent 50%, rgb(2 50 90 / 8%));
 }
 .heroInner {
   position: relative;
-  display: flex;
-  align-items: center;
-  min-height: 550px;
+  padding-top: 230px;
 }
 .heroCopy {
-  max-width: 790px;
-  padding: 75px 0 90px;
+  width: calc(100% + 2 * var(--page-gutter));
+  margin-inline: calc(-1 * var(--page-gutter));
+  padding: 64px var(--page-gutter) 40px;
+  background: var(--night);
+  clip-path: polygon(0 5%, 30% 0, 100% 8%, 100% 100%, 0 100%);
 }
 .heroCopy > :global(.eyebrow) {
-  color: #f6dfd4;
-  animation: rise 0.8s 0.1s both;
+  color: var(--accent);
 }
 .heroCopy h1 {
-  font-size: var(--text-hero);
-  line-height: 1.12;
-  letter-spacing: var(--tracking-display);
-  margin: 25px 0;
-  animation: rise 1s 0.18s both;
-  font-family: var(--font-display);
-  font-weight: 400;
-  text-transform: uppercase;
+  margin: 16px 0 20px;
+  font-size: var(--text-page-title);
+  font-weight: 500;
+  line-height: 1.15;
+  color: #fff;
 }
 .heroCopy h1 span {
   display: block;
-  color: #ff9b6b;
+  color: #fff;
 }
 .heroCopy > p {
-  font-size: var(--text-body);
-  max-width: 590px;
-  color: #dbe3ec;
-  animation: rise 1s 0.27s both;
+  max-width: 560px;
+  color: #e1edf6;
+  font-size: 16px;
+  line-height: 1.5;
 }
 .heroAction {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  gap: 34px;
+  gap: 20px;
+  max-width: 100%;
   min-height: 50px;
-  padding: 14px 20px;
-  border: 1px solid #dfb8a5;
-  background: #ffffff0f;
+  padding: 12px 24px;
+  margin-top: 24px;
+  border: 1px solid var(--accent);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
   color: #fff;
-  font-size: var(--text-action);
-  margin-top: 27px;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0% 100%;
+  background-position: left;
+  background-repeat: no-repeat;
   transition:
-    background 0.25s,
-    border-color 0.25s;
-  animation: rise 1s 0.36s both;
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: var(--tracking-display);
-  text-transform: uppercase;
-  border-color: #ffffff70;
+    background-size 0.5s ease,
+    color 0.3s;
+}
+.heroAction svg {
+  flex-shrink: 0;
 }
 .heroAction:hover {
-  background: var(--accent-ink);
-  border-color: var(--accent-ink);
+  background-size: 100% 100%;
+  color: var(--ink);
 }
 .heroAction:focus-visible {
   outline-color: #fff;
 }
 .caption {
   position: absolute;
-  right: 4.5%;
-  bottom: 25px;
-  color: #fbe6dc;
-  background: rgba(8, 21, 43, 0.75);
-  padding: 8px 12px;
-  font-size: var(--text-caption);
-  line-height: 1.5;
+  right: var(--page-gutter);
+  top: 188px;
+  max-width: calc(100% - 2 * var(--page-gutter));
+  background: rgb(2 50 90 / 80%);
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 18px;
 }
 .field {
-  position: relative;
-  isolation: isolate;
-  scroll-margin-top: 100px;
-  padding-top: 48px;
-  background: var(--paper);
-}
-.field::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: none;
-  mask-image: linear-gradient(#000, transparent 85%);
-}
-.page[data-theme="machines"] .heroInner {
-  min-height: 490px;
-}
-.page[data-theme="applications"] .field {
-  background: var(--paper);
-}
-.page[data-theme="applications"] .field::before {
-  background: none;
+  padding-top: 32px;
+  scroll-margin-top: 88px;
+  background: #fff;
 }
 .page[data-theme="applications"] :global(.application-row) {
-  gap: 6%;
-  padding: 28px;
-  margin-bottom: 38px;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(233, 207, 194, 0.7);
-  border-radius: 12px;
-  box-shadow: 0 15px 45px rgba(105, 57, 33, 0.035);
-}
-.page[data-theme="applications"] :global(.application-image) {
-  border-radius: 6px;
-}
-.page[data-theme="applications"]
-  :global(.application-row):nth-child(even)
-  > :first-child {
-  order: 1;
+  padding: 20px;
+  margin-bottom: 32px;
+  gap: 32px;
+  border: 1px solid var(--line);
+  box-shadow: 0 0 24px #00325a0f;
+  background: #fff;
 }
 .page[data-theme="expertise"] :global(.approach-explorer) {
-  padding: 35px;
-  background: rgba(255, 255, 255, 0.85);
+  padding: 24px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  background: var(--surface);
 }
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(22px);
+@media (min-width: 768px) {
+  .heroMedia {
+    height: 340px;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@media (max-width: 800px) {
-  .heroInner,
-  .page[data-theme="machines"] .heroInner {
-    min-height: 430px;
+  .heroInner {
+    padding-top: 310px;
   }
   .heroCopy {
-    max-width: 650px;
-    padding: 46px 0 76px;
-  }
-  .heroCopy h1 {
-    margin: 22px 0;
-  }
-  .heroCopy > p {
-    font-size: var(--text-body);
-    max-width: 490px;
-    color: #dbe3ec;
-  }
-  .heroImage {
-    object-position: var(--hero-mobile-focal);
-  }
-  .heroVeil {
-    background: linear-gradient(
-      180deg,
-      rgba(8, 21, 43, 0.92),
-      rgba(8, 21, 43, 0.82) 72%,
-      rgba(8, 21, 43, 0.72)
-    );
-  }
-  .heroAction {
-    margin-top: 23px;
-    border-color: #ffffff70;
-    background: #ffffff0f;
+    padding-top: 72px;
+    padding-bottom: 48px;
   }
   .caption {
-    right: 5%;
-    bottom: 18px;
+    top: 260px;
+  }
+  .heroCopy > p {
+    font-size: 18px;
   }
   .field {
-    padding-top: 30px;
-    background: var(--paper);
+    padding-top: 48px;
   }
-  .page[data-theme="machines"] :global(.page-content) {
-    padding-bottom: 40px;
+}
+@media (min-width: 1024px) {
+  .heroMedia {
+    inset: 0;
+    height: 100%;
+  }
+  .heroImage {
+    object-position: var(--hero-focal);
+  }
+  .heroInner {
+    display: flex;
+    align-items: flex-end;
+    min-height: 570px;
+    padding-top: 56px;
+  }
+  .heroCopy {
+    margin-inline: auto 0;
+    width: 68%;
+    max-width: 770px;
+    padding: 88px 48px 48px 80px;
+    background: rgb(2 50 90 / 94%);
+    clip-path: polygon(0 90%, 10% 100%, 100% 100%, 100% 5%, 95% 0, 5% 12%);
+  }
+  .heroCopy h1 {
+    font-size: 48px;
+    line-height: 1;
+  }
+  .caption {
+    top: 20px;
+    right: var(--page-gutter);
   }
   .page[data-theme="applications"] :global(.application-row) {
-    padding: 20px;
-    gap: 25px;
-    margin-bottom: 26px;
+    padding: 32px;
+    gap: 48px;
   }
   .page[data-theme="applications"]
     :global(.application-row):nth-child(even)
     > :first-child {
-    order: 0;
+    order: 1;
   }
   .page[data-theme="expertise"] :global(.approach-explorer) {
-    padding: 22px;
-  }
-}
-@media (max-width: 480px) {
-  .heroInner {
-    min-height: 445px;
-  }
-  .page[data-theme="machines"] .heroInner {
-    min-height: 385px;
-  }
-  .heroCopy {
-    padding: 36px 0 74px;
-  }
-  .heroCopy > p {
-    font-size: var(--text-body);
-    color: #dbe3ec;
-  }
-  .heroCopy > :global(.eyebrow) {
-    font-size: var(--text-label);
-  }
-  .heroAction {
-    padding: 12px 17px;
-    min-height: 46px;
-    border-color: #ffffff70;
-    background: #ffffff0f;
-  }
-  .page[data-theme="applications"] :global(.application-row) {
-    padding: 16px;
-  }
-  .page[data-theme="applications"] :global(.application-row h2) {
-    font-size: var(--text-section);
-    font-family: var(--font-display);
-    font-weight: 400;
-    letter-spacing: var(--tracking-display);
-    text-transform: uppercase;
-    line-height: 1.12;
-  }
-  .page[data-theme="expertise"] :global(.approach-explorer) {
-    padding: 18px;
+    padding: 40px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .heroCopy > :global(.eyebrow),
-  .heroCopy h1,
-  .heroCopy > p,
-  .heroAction {
-    animation: none;
-  }
   .heroAction {
     transition: none;
   }

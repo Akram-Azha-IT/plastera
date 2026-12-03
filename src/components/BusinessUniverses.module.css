@@ -1,56 +1,49 @@
 .section {
   background: #fff;
-  color: #101b2e;
-  padding: 40px 0 72px;
+  color: var(--ink);
+  padding: 48px 0;
 }
 .inner {
   max-width: 1600px;
   margin: auto;
+  padding-inline: 24px;
 }
 .header {
-  margin: 0 5% 28px;
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px 30px;
-}
-.eyebrow,
-.header h2,
-.label,
-.content h3,
-.action {
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: 0.015em;
-  text-transform: uppercase;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 24px;
 }
 .eyebrow {
-  font-size: 17px;
-  color: var(--accent-ink);
+  color: var(--secondary);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
 }
 .header h2 {
-  font-size: 30px;
-  line-height: 1.3;
+  max-width: 800px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  padding: 0 5%;
+  gap: 12px;
 }
 .card {
   position: relative;
   isolation: isolate;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  min-height: 400px;
-  padding: clamp(24px, 2.5vw, 36px);
+  justify-content: flex-end;
+  min-height: 300px;
+  padding: 16px 12px;
   overflow: hidden;
-  border: 1px solid #ffffff26;
-  border-radius: 8px;
-  background: #061323;
+  background: var(--night);
   color: #fff;
 }
 .media {
@@ -61,7 +54,7 @@
 .image {
   object-fit: cover;
   object-position: 61% center;
-  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform 500ms ease;
 }
 .card[data-universe="matieres"] .image {
   object-position: 68% center;
@@ -72,161 +65,157 @@
   z-index: -1;
   background: linear-gradient(
     180deg,
-    #0411208c,
-    #0411201a 25%,
-    #041120c9 60%,
-    #041120f5 100%
+    rgb(2 50 90 / 12%),
+    rgb(2 50 90 / 75%) 45%,
+    #02325a 100%
   );
   pointer-events: none;
 }
-.label {
-  font-size: 17px;
-  line-height: 1.4;
-  color: #ff9b6b;
-}
-.content {
-  margin-top: 36px;
-}
-.content h3 {
-  font-size: clamp(40px, 4vw, 58px);
-  line-height: 1.05;
-}
-.content p {
-  max-width: 340px;
-  min-height: 3.4em;
-  margin: 14px 0 18px;
-  color: #dbe3ec;
-  font-size: 13px;
-  line-height: 1.7;
+.label,
+.full {
+  display: none;
 }
 .compact {
-  display: none;
+  display: inline;
+}
+.content {
+  margin-top: 80px;
+}
+.content h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.content p {
+  min-height: 4.5em;
+  margin: 12px 0 16px;
+  color: #fff;
+  font-size: 13px;
+  line-height: 20px;
 }
 .action {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  border-top: 1px solid #ffffff3d;
-  padding-top: 18px;
-  font-size: 21px;
-  line-height: 1.3;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(255 255 255 / 25%);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
 }
 .arrow {
   display: grid;
   place-items: center;
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--accent-bright);
-  border-radius: 4px;
-  color: #ff9b6b;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
   transition:
-    background 0.3s,
-    color 0.3s;
+    background 300ms ease,
+    color 300ms ease;
 }
 .arrow svg {
-  transition: transform 0.3s;
+  width: 18px;
+  height: 18px;
 }
 .card:focus-visible {
-  outline: 3px solid #ff9b6b;
+  outline: 3px solid var(--accent);
   outline-offset: -5px;
 }
 .card:is(:hover, :focus-visible) .arrow {
   background: var(--accent);
-  color: #fff;
+  color: var(--night);
 }
-.card:is(:hover, :focus-visible) .arrow svg {
-  transform: translate(2px, -2px);
-}
-@media (hover: hover) and (pointer: fine) {
-  .card:hover .image {
-    transform: scale(1.045);
-  }
-}
-@media (max-width: 1000px) {
-  .card {
-    min-height: 360px;
-  }
-  .label {
-    max-width: 220px;
-  }
-  .content {
-    margin-top: 30px;
-  }
-  .content p {
-    min-height: 5.1em;
-  }
-}
-@media (max-width: 700px) {
+@media (min-width: 640px) {
   .section {
-    padding: 28px 0 40px;
+    padding-block: 64px;
+  }
+  .inner {
+    padding-inline: 32px;
   }
   .header {
-    margin: 0 6% 24px;
-    display: grid;
-    gap: 10px;
-  }
-  .eyebrow {
-    font-size: 16px;
+    margin-bottom: 32px;
   }
   .header h2 {
-    font-size: 27px;
+    font-size: 36px;
+    line-height: 40px;
   }
   .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    padding: 0 6%;
+    gap: 20px;
   }
   .card {
-    min-width: 0;
-    min-height: 300px;
-    padding: clamp(12px, 3vw, 18px);
-    justify-content: flex-end;
+    padding: 24px;
+    min-height: 380px;
   }
-  .label,
-  .full {
-    display: none;
-  }
-  .compact {
-    display: inline;
-  }
-  .content {
-    margin-top: 90px;
+  .label {
+    display: block;
+    margin-bottom: auto;
+    color: var(--accent);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
   }
   .content h3 {
-    font-size: clamp(24px, 7vw, 34px);
-    line-height: 1.08;
+    font-size: 24px;
+    line-height: 32px;
   }
   .content p {
-    font-size: 11px;
-    line-height: 1.5;
+    font-size: 14px;
+    line-height: 22px;
     min-height: 4.5em;
-    margin: 10px 0 14px;
+    max-width: 340px;
+  }
+  .compact {
+    display: none;
+  }
+  .full {
+    display: inline;
   }
   .action {
     font-size: 16px;
-    gap: 8px;
-    padding-top: 12px;
+    line-height: 24px;
   }
   .arrow {
-    flex-basis: 30px;
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
   }
-  .arrow svg {
-    width: 18px;
-    height: 18px;
+}
+@media (min-width: 1024px) {
+  .section {
+    padding-block: 80px;
+  }
+  .inner {
+    padding-inline: 80px;
+  }
+  .header h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+  .card {
+    min-height: 420px;
+    padding: 32px;
+  }
+  .content p {
+    min-height: 3em;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .card:hover .image {
+    transform: scale(1.04);
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .image,
-  .arrow,
-  .arrow svg {
+  .arrow {
     transition: none;
   }
-  .card:hover .image,
-  .card:is(:hover, :focus-visible) .arrow svg {
+  .card:hover .image {
     transform: none;
   }
 }

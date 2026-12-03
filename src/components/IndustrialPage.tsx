@@ -4,7 +4,7 @@ import { ArrowDown } from "lucide-react";
 import s from "./IndustrialPage.module.css";
 
 type Props = {
-  theme: "machines" | "applications" | "expertise";
+  theme: "machines" | "applications" | "expertise" | "materials";
   eyebrow: string;
   title: string;
   accent: string;
@@ -12,7 +12,7 @@ type Props = {
   image: string;
   position: string;
   mobilePosition: string;
-  caption: string;
+  caption?: string;
   action: string;
   contentId: string;
   children: ReactNode;
@@ -61,7 +61,7 @@ export default function IndustrialPage({
               {action} <ArrowDown size={18} aria-hidden="true" />
             </a>
           </div>
-          <span className={s.caption}>{caption}</span>
+          {caption && <span className={s.caption}>{caption}</span>}
         </div>
       </section>
       <div className={s.field} id={contentId}>

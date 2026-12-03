@@ -6,7 +6,6 @@ import Link from "next/link";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { sectors } from "@/data/catalog";
-import { tanker } from "@/lib/fonts";
 import { getApplicationRailState } from "@/lib/applicationRail";
 import s from "./IndustrialApplications.module.css";
 
@@ -121,7 +120,7 @@ export default function IndustrialApplications() {
       id="applications-industrielles"
       data-industrial-applications
       data-applications-layout="partners"
-      className={tanker.variable + " " + s.section}
+      className={s.section}
       aria-labelledby="industrial-applications-title"
     >
       <div className={s.inner}>

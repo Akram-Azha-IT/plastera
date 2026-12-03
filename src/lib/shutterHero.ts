@@ -39,7 +39,7 @@ export function shutterReadingInterval(characters: number) {
 export const shutterStatements = [
   [
     { text: "Des presses Shibaura ", muted: false },
-    { text: "tout-électriques ", muted: true },
+    { text: "entièrement électriques ", muted: true },
     { text: "pour transformer vos matières en pièces ", muted: false },
     { text: "précises, régulières et performantes.", muted: true },
   ],

@@ -1,368 +1,42 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import Image from "next/image";
+import type { MouseEvent } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { materialGroups, materials } from "@/data/catalog";
 import { resolveMaterialSelection } from "@/lib/materialSelection";
-import {
-  getMaterialGalleryState,
-  getMaterialGalleryStep,
-} from "@/lib/materialGallery";
 import s from "@/app/matieres-premieres/materials.module.css";
 
 gsap.registerPlugin(ScrollTrigger);
-type Family = (typeof materialGroups)[number];
-
-function MaterialGallery({ family }: { family: Family }) {
-  const root = useRef<HTMLElement>(null);
-  const rail = useRef<HTMLDivElement>(null);
-  const [position, setPosition] = useState({
-    index: 0,
-    atStart: true,
-    atEnd: false,
-  });
-  const items = materials.filter((material) => material.category === family.id);
-
-  useEffect(() => {
-    const node = rail.current;
-    if (!node) return;
-    let frame = 0;
-    const update = () => {
-      const cards = Array.from(
-        node.querySelectorAll<HTMLElement>("[data-material-card]"),
-      );
-      const first = cards[0]?.offsetLeft ?? 0;
-      const max = Math.max(0, node.scrollWidth - node.clientWidth);
-      const next = getMaterialGalleryState(
-        cards.map((card) => card.offsetLeft - first),
-        node.scrollLeft,
-        max,
-      );
-      setPosition((previous) =>
-        previous.index === next.index &&
-        previous.atStart === next.atStart &&
-        previous.atEnd === next.atEnd
-          ? previous
-          : next,
-      );
-    };
-    const schedule = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(update);
-    };
-    const observer = new ResizeObserver(schedule);
-    observer.observe(node);
-    node.addEventListener("scroll", schedule, { passive: true });
-    update();
-    return () => {
-      observer.disconnect();
-      cancelAnimationFrame(frame);
-      node.removeEventListener("scroll", schedule);
-    };
-  }, []);
-
-  useLayoutEffect(() => {
-    const node = rail.current;
-    const section = root.current;
-    if (!node || !section) return;
-    const media = gsap.matchMedia();
-    media.add("(prefers-reduced-motion: no-preference)", () => {
-      const context = gsap.context(() => {
-        gsap.from(section.querySelector("[data-family-heading]"), {
-          y: 36,
-          opacity: 0,
-          duration: 0.9,
-          ease: "power3.out",
-          scrollTrigger: { trigger: section, start: "top 90%", once: true },
-        });
-        gsap.from(node, {
-          clipPath: "inset(0 8% 0 0)",
-          y: 32,
-          duration: 1.1,
-          ease: "power3.out",
-          scrollTrigger: { trigger: node, start: "top 93%", once: true },
-        });
-        node
-          .querySelectorAll<HTMLElement>("[data-material-card]")
-          .forEach((card) => {
-            gsap.fromTo(
-              card.querySelector("[data-art-photo]"),
-              { xPercent: -9, scale: 1.16, rotation: -2 },
-              {
-                xPercent: 9,
-                scale: 1.05,
-                rotation: 2,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: card,
-                  scroller: node,
-                  horizontal: true,
-                  start: "left right",
-                  end: "right left",
-                  scrub: 0.5,
-                },
-              },
-            );
-            gsap.fromTo(
-              card.querySelector("[data-art-code]"),
-              { xPercent: 8 },
-              {
-                xPercent: -8,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: card,
-                  scroller: node,
-                  horizontal: true,
-                  start: "left right",
-                  end: "right left",
-                  scrub: 0.4,
-                },
-              },
-            );
-          });
-      }, section);
-      return () => context.revert();
-    });
-    let disposed = false;
-    const refresh = () => {
-      if (!disposed) ScrollTrigger.refresh();
-    };
-    section
-      .querySelectorAll("img")
-      .forEach((image) => image.addEventListener("load", refresh));
-    document.fonts.ready.then(refresh);
-    return () => {
-      disposed = true;
-      media.revert();
-      section
-        .querySelectorAll("img")
-        .forEach((image) => image.removeEventListener("load", refresh));
-    };
-  }, []);
-
-  useEffect(() => {
-    const node = rail.current;
-    if (!node) return;
-    let startX = 0,
-      startScroll = 0,
-      pointer: number | null = null,
-      dragged = false;
-    const down = (event: PointerEvent) => {
-      if (
-        event.pointerType !== "mouse" ||
-        event.button !== 0 ||
-        (event.target as HTMLElement).closest("a, button")
-      )
-        return;
-      startX = event.clientX;
-      startScroll = node.scrollLeft;
-      pointer = event.pointerId;
-      dragged = false;
-    };
-    const move = (event: PointerEvent) => {
-      if (pointer !== event.pointerId) return;
-      const distance = event.clientX - startX;
-      if (!dragged && Math.abs(distance) > 6) {
-        dragged = true;
-        node.setPointerCapture(event.pointerId);
-        node.dataset.dragging = "true";
-      }
-      if (dragged) {
-        event.preventDefault();
-        node.scrollLeft = startScroll - distance;
-      }
-    };
-    const up = (event: PointerEvent) => {
-      if (pointer !== event.pointerId) return;
-      if (node.hasPointerCapture(event.pointerId))
-        node.releasePointerCapture(event.pointerId);
-      pointer = null;
-      delete node.dataset.dragging;
-    };
-    node.addEventListener("pointerdown", down);
-    node.addEventListener("pointermove", move);
-    window.addEventListener("pointerup", up);
-    node.addEventListener("pointercancel", up);
-    return () => {
-      node.removeEventListener("pointerdown", down);
-      node.removeEventListener("pointermove", move);
-      window.removeEventListener("pointerup", up);
-      node.removeEventListener("pointercancel", up);
-    };
-  }, []);
-
-  const go = (index: number) => {
-    const node = rail.current;
-    if (!node) return;
-    const cards = node.querySelectorAll<HTMLElement>("[data-material-card]");
-    const card = cards[Math.max(0, Math.min(index, cards.length - 1))];
-    if (!card) return;
-    node.scrollTo({
-      left: card.offsetLeft - cards[0].offsetLeft,
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "instant"
-        : "smooth",
-    });
-  };
-
-  const step = (direction: -1 | 1) => {
-    const node = rail.current;
-    if (!node) return;
-    const cards = Array.from(
-      node.querySelectorAll<HTMLElement>("[data-material-card]"),
-    );
-    const first = cards[0]?.offsetLeft ?? 0;
-    node.scrollTo({
-      left: getMaterialGalleryStep(
-        cards.map((card) => card.offsetLeft - first),
-        node.scrollLeft,
-        direction,
-        Math.max(0, node.scrollWidth - node.clientWidth),
-      ),
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "instant"
-        : "smooth",
-    });
-  };
-
-  return (
-    <section
-      ref={root}
-      id={family.id}
-      className={s.family}
-      data-tone={family.id === "commodite" ? "light" : "blue"}
-      aria-labelledby={family.id + "-title"}
-    >
-      <header className={s.familyHeader} data-family-heading>
-        <div>
-          <span className="eyebrow">
-            {family.id === "commodite"
-              ? "Les essentiels"
-              : "L’exigence technique"}
-          </span>
-          <h3 id={family.id + "-title"}>{family.label}</h3>
-        </div>
-      </header>
-      <nav
-        className={s.materialIndex}
-        aria-label={"Accès direct aux " + family.label.toLowerCase()}
-      >
-        {items.map((material, index) => (
-          <a
-            key={material.id}
-            href={"#" + material.id}
-            aria-current={position.index === index ? "true" : undefined}
-            onClick={(event) => {
-              event.preventDefault();
-              go(index);
-              window.history.replaceState(null, "", "#" + material.id);
-            }}
-          >
-            {material.code}
-          </a>
-        ))}
-      </nav>
-      <div
-        ref={rail}
-        className={s.rail}
-        data-material-rail
-        tabIndex={0}
-        role="region"
-        aria-label={"Galerie des " + family.label.toLowerCase()}
-        onKeyDown={(event) => {
-          if (event.target !== event.currentTarget) return;
-          if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
-            event.preventDefault();
-            step(event.key === "ArrowRight" ? 1 : -1);
-          }
-        }}
-      >
-        {items.map((material, index) => (
-          <article
-            key={material.id}
-            id={material.id}
-            className={s.materialCard}
-            data-material-card
-            aria-label={material.code + ", " + material.name}
-          >
-            <div className={s.cardArt} aria-hidden="true">
-              <div className={s.artPhoto} data-art-photo>
-                <Image
-                  src="/images/materials-editorial.png"
-                  alt=""
-                  fill
-                  sizes="(max-width:800px) 90vw, 48vw"
-                  className={s.artImage}
-                  style={{ objectPosition: 35 + (index % 4) * 18 + "% center" }}
-                  draggable={false}
-                />
-              </div>
-              <div className={s.artVeil} />
-              <span
-                className={s.artCode}
-                data-art-code
-                data-paired={material.code.includes(" / ")}
-              >
-                {material.code.split(" / ").map((code) => (
-                  <span key={code}>{code}</span>
-                ))}
-              </span>
-              <span className={s.artCaption}>Polymères</span>
-            </div>
-            <div className={s.cardCopy}>
-              <span className={s.grade}>
-                {material.types ?? "Grade défini selon votre application"}
-              </span>
-              <h4>{material.name}</h4>
-              <p>
-                {material.description ??
-                  "Des polymères techniques pour vos applications industrielles. Notre équipe vous accompagne dans le choix du grade et votre approvisionnement."}
-              </p>
-              <Link
-                href={
-                  "/contact?type=matiere&material=" +
-                  encodeURIComponent(material.code + " / " + material.name)
-                }
-                className={s.cardQuote}
-                aria-label={"Demander un devis pour " + material.code}
-              >
-                Parlons de votre projet{" "}
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
 
 export default function MaterialExplorer() {
   const root = useRef<HTMLElement>(null);
+  const [activeFamily, setActiveFamily] = useState<string>(
+    materialGroups[0].id,
+  );
+  const [selectedMaterial, setSelectedMaterial] = useState<string | null>(null);
+
   useEffect(() => {
     let frame = 0;
     const restore = () => {
-      const material = resolveMaterialSelection(
-        materials,
-        window.location.hash,
+      const fragment = window.location.hash;
+      const material = resolveMaterialSelection(materials, fragment);
+      if (!material) {
+        setSelectedMaterial(null);
+        return;
+      }
+      const familyLink = materialGroups.some(
+        (family) => "#" + family.id === fragment,
       );
-      if (!material) return;
+      setActiveFamily(material.category);
+      setSelectedMaterial(familyLink ? null : material.id);
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const card = document.getElementById(material.id);
-        const rail = card?.closest<HTMLElement>("[data-material-rail]");
-        if (!card || !rail) return;
-        const first = rail.querySelector<HTMLElement>("[data-material-card]");
-        rail.scrollTo({
-          left: card.offsetLeft - (first?.offsetLeft ?? 0),
-          behavior: "instant",
-        });
         document
-          .getElementById(material.category)
+          .getElementById(familyLink ? material.category : material.id)
           ?.scrollIntoView({ block: "start", behavior: "instant" });
       });
     };
@@ -373,36 +47,155 @@ export default function MaterialExplorer() {
       window.removeEventListener("hashchange", restore);
     };
   }, []);
+
+  useEffect(() => {
+    const node = root.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries)
+          if (entry.isIntersecting) setActiveFamily(entry.target.id);
+      },
+      { rootMargin: "-120px 0px -50% 0px", threshold: 0 },
+    );
+    node
+      .querySelectorAll("[data-material-family]")
+      .forEach((family) => observer.observe(family));
+    return () => observer.disconnect();
+  }, []);
+
+  useLayoutEffect(() => {
+    const node = root.current;
+    if (!node) return;
+    const media = gsap.matchMedia();
+    media.add("(prefers-reduced-motion: no-preference)", () => {
+      const context = gsap.context(() => {
+        node
+          .querySelectorAll<HTMLElement>("[data-material-family]")
+          .forEach((family) => {
+            gsap.from(family.querySelectorAll("[data-material-card]"), {
+              y: 18,
+              opacity: 0,
+              duration: 0.5,
+              stagger: 0.035,
+              ease: "power3.out",
+              scrollTrigger: { trigger: family, start: "top 95%", once: true },
+            });
+          });
+      }, node);
+      return () => context.revert();
+    });
+    return () => media.revert();
+  }, []);
+
+  const navigate = (event: MouseEvent<HTMLAnchorElement>, id: string) => {
+    if (
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    )
+      return;
+    event.preventDefault();
+    if (window.location.hash !== "#" + id)
+      window.history.pushState(null, "", "#" + id);
+    setActiveFamily(id);
+    setSelectedMaterial(null);
+    document.getElementById(id + "-title")?.focus({ preventScroll: true });
+    document.getElementById(id)?.scrollIntoView({
+      block: "start",
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "instant"
+        : "smooth",
+    });
+  };
+
   return (
     <section
-      id="catalogue"
       ref={root}
+      id="material-library"
       className={s.explorer}
       aria-labelledby="catalogue-title"
     >
-      <header className={s.explorerHeader}>
-        <div>
-          <span className="eyebrow">La matière en mouvement</span>
-          <h2 id="catalogue-title">
-            Explorer.
-            <br />
-            <span>Ressentir le potentiel.</span>
-          </h2>
-        </div>
+      <header className={s.intro}>
+        <span className="eyebrow">Notre offre matières</span>
+        <h2 id="catalogue-title">Deux familles. Votre matière.</h2>
         <p>
-          Parcourez les familles de polymères. Chaque matière ouvre une nouvelle
-          possibilité pour votre application.
+          Les essentiels de la transformation et les polymères techniques,
+          réunis pour votre production.
         </p>
       </header>
-      <nav className={s.familyLinks} aria-label="Familles de matières">
+      <nav className={s.familyNav} aria-label="Familles de matières">
         {materialGroups.map((family) => (
-          <a href={"#" + family.id} key={family.id}>
-            {family.shortLabel} <ArrowUpRight size={16} aria-hidden="true" />
+          <a
+            key={family.id}
+            href={"#" + family.id}
+            aria-current={activeFamily === family.id ? "location" : undefined}
+            onClick={(event) => navigate(event, family.id)}
+          >
+            {family.shortLabel}
           </a>
         ))}
       </nav>
       {materialGroups.map((family) => (
-        <MaterialGallery key={family.id} family={family} />
+        <section
+          key={family.id}
+          id={family.id}
+          className={s.family}
+          data-material-family
+          data-tone={family.id === "commodite" ? "essential" : "technical"}
+          aria-labelledby={family.id + "-title"}
+        >
+          <header className={s.familyHeader}>
+            <h3 id={family.id + "-title"} tabIndex={-1}>
+              {family.label}
+            </h3>
+            <p>{family.description}</p>
+          </header>
+          <div className={s.materialGrid}>
+            {materials
+              .filter((material) => material.category === family.id)
+              .map((material) => (
+                <article
+                  key={material.id}
+                  id={material.id}
+                  className={s.materialCard}
+                  data-material-card
+                  data-selected={selectedMaterial === material.id}
+                >
+                  <Link
+                    className={s.cardLink}
+                    href={
+                      "/contact?type=matiere&material=" +
+                      encodeURIComponent(material.code + " / " + material.name)
+                    }
+                    aria-label={
+                      "Demander un devis pour " +
+                      material.code +
+                      ", " +
+                      material.name
+                    }
+                  >
+                    <span
+                      className={s.code}
+                      data-paired={material.code.includes(" / ")}
+                    >
+                      {material.code}
+                    </span>
+                    <h4>{material.name}</h4>
+                    {material.types &&
+                      material.types !== "Grades selon application" && (
+                        <p className={s.types}>{material.types}</p>
+                      )}
+                    <span className={s.cardAction}>
+                      Devis <ArrowUpRight size={16} aria-hidden="true" />
+                    </span>
+                  </Link>
+                </article>
+              ))}
+          </div>
+        </section>
       ))}
     </section>
   );

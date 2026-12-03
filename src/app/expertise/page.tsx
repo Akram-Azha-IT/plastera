@@ -16,7 +16,6 @@ export default function Page() {
       image="/images/factory_tech.jpg"
       position="70% 48%"
       mobilePosition="60% 48%"
-      caption="Comprendre le procédé pour guider le choix"
       action="Découvrir notre approche"
       contentId="approche-plastera"
     >

@@ -4,18 +4,18 @@ export const machines = [
   {
     slug: "ec230sxiii",
     name: "EC230SXIII",
-    size: "Moyen tonnage",
+    size: "Petit tonnage",
     image: "/images/ec230sx3.jpg",
     description:
-      "Une presse tout-électrique pour vos projets d’injection de pièces techniques, d’emballages et de biens de consommation.",
+      "Une presse entièrement électrique pour vos projets d’injection de pièces techniques, d’emballages et de biens de consommation.",
   },
   {
     slug: "ec650sxiii",
     name: "EC650SXIII",
-    size: "Grand tonnage",
+    size: "Fort tonnage",
     image: "/images/ec650sx3.jpg",
     description:
-      "Une presse tout-électrique de la gamme EC-SXIII pour la production de pièces de grandes dimensions.",
+      "Une presse entièrement électrique de la gamme EC-SXIII pour la production de pièces de grandes dimensions.",
   },
 ];
 export const materialGroups = [
@@ -61,7 +61,7 @@ export const materials: Material[] = [
     category: "commodite",
     code: "PP",
     name: "Polypropylène",
-    types: "Homopolymère, copolymère, random",
+    types: "Homopolymères et copolymères",
     description:
       "Du choix du grade à vos besoins d’approvisionnement, nous vous accompagnons dans vos applications en polypropylène.",
     uses: "Emballages, pièces techniques, biens de consommation",
@@ -113,7 +113,7 @@ export const materials: Material[] = [
     id: "pc-abs",
     category: "plastiques-techniques",
     code: "PC / ABS",
-    name: "Polycarbonate et ABS",
+    name: "Alliages PC/ABS",
   },
   {
     id: "gpps",
@@ -137,7 +137,7 @@ export const materials: Material[] = [
     id: "tpv",
     category: "plastiques-techniques",
     code: "TPV",
-    name: "Thermoplastiques vulcanisés",
+    name: "Élastomères thermoplastiques vulcanisés",
   },
 ];
 export const sectors = [

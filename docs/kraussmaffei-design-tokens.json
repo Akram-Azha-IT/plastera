@@ -1,0 +1,467 @@
+{
+  "reference": "https://www.kraussmaffei.com/en",
+  "date": "2026-12-02",
+  "method": "Shipped HTML/CSS/JavaScript with partial runtime and visual cross-validation in isolated Chrome",
+  "baseRemPxAssumption": 16,
+  "colors": {
+    "marine": "#02325A",
+    "orange": "#FF8300",
+    "white": "#FFFFFF",
+    "secondaryBlue": "#0278C9",
+    "paleBlue": "#F2F8FC",
+    "footer": "#F2F5F7",
+    "grayDark": "#404040",
+    "gray": "#CCCCCC",
+    "grayLighter": "#F2F2F2"
+  },
+  "typography": {
+    "family": "DINPro, Helvetica, Arial, sans-serif",
+    "declaredWeights": [
+      300,
+      400,
+      500,
+      700,
+      900
+    ],
+    "declaredItalicWeights": [
+      400,
+      700
+    ],
+    "fontSizeAdjust": "ex-height .53",
+    "tracking": "normal by default",
+    "case": "sentence case except selected labels/navigation tiers",
+    "sizesPx": {
+      "xs": [
+        12,
+        16
+      ],
+      "sm": [
+        14,
+        20
+      ],
+      "base": [
+        16,
+        24
+      ],
+      "lg": [
+        18,
+        28
+      ],
+      "xl": [
+        20,
+        28
+      ],
+      "2xl": [
+        24,
+        32
+      ],
+      "3xl": [
+        30,
+        36
+      ],
+      "4xl": [
+        36,
+        40
+      ],
+      "5xl": [
+        48,
+        48
+      ],
+      "6xl": [
+        60,
+        60
+      ]
+    },
+    "components": {
+      "sectionTitle": {
+        "weight": 500,
+        "base": [
+          24,
+          32
+        ],
+        "at640": [
+          30,
+          36
+        ],
+        "at768": [
+          36,
+          40
+        ],
+        "at1024": [
+          48,
+          48
+        ]
+      },
+      "photoPanelTitle": {
+        "weight": 500,
+        "base": [
+          24,
+          32
+        ],
+        "at768": [
+          48,
+          48
+        ]
+      },
+      "activityH1": {
+        "weight": 500,
+        "base": [
+          30,
+          36
+        ],
+        "at640": [
+          48,
+          48
+        ]
+      },
+      "productH1": {
+        "weight": 500,
+        "base": [
+          30,
+          36
+        ],
+        "at640": [
+          36,
+          40
+        ],
+        "at1024": [
+          60,
+          60
+        ]
+      },
+      "cardTitle": {
+        "weight": 500,
+        "base": [
+          18,
+          28
+        ],
+        "at640": [
+          20,
+          28
+        ],
+        "at1024": [
+          24,
+          32
+        ]
+      },
+      "cardText": {
+        "weight": 400,
+        "size": [
+          16,
+          24
+        ]
+      },
+      "editorialSubtitle": {
+        "weight": 300,
+        "base": [
+          20,
+          28
+        ],
+        "at640": [
+          24,
+          32
+        ],
+        "at768": [
+          30,
+          36
+        ],
+        "at1024": [
+          36,
+          40
+        ]
+      },
+      "footerLinks": {
+        "weight": 500,
+        "base": [
+          16,
+          24
+        ],
+        "at640": [
+          18,
+          28
+        ]
+      },
+      "formLabel": {
+        "weight": 700,
+        "size": [
+          18,
+          28
+        ]
+      },
+      "formInput": {
+        "size": [
+          16,
+          24
+        ]
+      }
+    },
+    "genericDefaults": {
+      "h1": [
+        48,
+        48,
+        700
+      ],
+      "h1AtMax640": [
+        36,
+        40,
+        700
+      ],
+      "h2": [
+        36,
+        40,
+        700
+      ],
+      "h3": [
+        30,
+        36,
+        700
+      ],
+      "h4": [
+        24,
+        32,
+        700
+      ],
+      "paragraph": [
+        20,
+        28,
+        400
+      ]
+    },
+    "notes": [
+      "Generic defaults are overridden by component utility classes.",
+      "No weight-600 face was declared despite a font-semibold utility.",
+      "Font reuse rights were not reviewed; no font files are redistributed."
+    ]
+  },
+  "layout": {
+    "breakpointsPx": [
+      640,
+      768,
+      1024,
+      1280,
+      1536
+    ],
+    "container": {
+      "width": "100%",
+      "marginInline": "auto",
+      "paddingInlinePx": 32,
+      "maxWidthsPx": [
+        640,
+        768,
+        1024,
+        1280,
+        1536
+      ]
+    },
+    "mainContentAdditionalPaddingAt1024Px": 80,
+    "headerOffsetPx": {
+      "base": 60,
+      "at1024": 124
+    },
+    "spacingUnitPx": 4,
+    "commonSectionSpacingPx": [
+      48,
+      64,
+      80,
+      112,
+      144
+    ],
+    "gridGapsPx": [
+      12,
+      16,
+      20
+    ],
+    "industryColumns": {
+      "base": 1,
+      "at640": 2,
+      "at1024": 3
+    },
+    "hero": {
+      "content": "video, no textual heading in captured homepage hero markup",
+      "height": "calc(100dvh - 320px)",
+      "atMax1279": "calc(100dvh - 264px)",
+      "atMaxHeight600": "100dvh",
+      "atMaxWidth767": "auto",
+      "declaredRatios": {
+        "base": "16/9",
+        "at768": "3/2",
+        "at1024": "6/3",
+        "at1280": "7/3"
+      },
+      "note": "Explicit height can override ratio; width<=767 rule follows short-screen rule."
+    }
+  },
+  "components": {
+    "button": {
+      "shape": "rectangular",
+      "borderPx": 1,
+      "paddingPx": [
+        12,
+        24
+      ],
+      "weight": 300,
+      "inheritedSizeTypicallyPx": 16,
+      "fill": "scaleX(0) to scaleX(1) from left, orange",
+      "fillDurationMs": 500,
+      "colorDurationMs": 300
+    },
+    "compactButton": {
+      "size": [
+        14,
+        20
+      ],
+      "weight": 500
+    },
+    "card": {
+      "imageRatio": "5/3",
+      "paddingPx": {
+        "base": 16,
+        "at640": 24
+      },
+      "shadow": "0 0 24px #00325A0F",
+      "scope": "editorial cards"
+    },
+    "diagonalPanel": {
+      "maxWidthPx": 770,
+      "desktop": "polygon(0 90%,10% 100%,100% 100%,100% 5%,95% 0,5% 15%)",
+      "atMax1023": "polygon(100% 100%,0 100%,0 5%,30% 0,100% 12%)",
+      "mobilePosition": "in normal flow below photo"
+    },
+    "footer": {
+      "background": "#F2F5F7",
+      "linkColumnsMobile": 2,
+      "linkGroupsFlexAt640": true,
+      "companyBlockRightAt1280": true,
+      "paddingTopHorizontalBottomPx": {
+        "base": [
+          32,
+          16,
+          32
+        ],
+        "at640": [
+          48,
+          24,
+          40
+        ],
+        "at1024": [
+          64,
+          32,
+          48
+        ]
+      }
+    }
+  },
+  "motion": {
+    "headerMs": 500,
+    "mobileMenuMs": 300,
+    "accordionHeightMs": 500,
+    "slider": {
+      "transitionMs": 500,
+      "baseDelayMs": 5000,
+      "baseLoop": true,
+      "heroAutoplay": false,
+      "industry": {
+        "slidesPerView": {
+          "base": 1,
+          "at768": 2,
+          "at1024": 3
+        },
+        "gapPx": 20,
+        "loop": false
+      },
+      "productGallery": {
+        "gapPx": 25,
+        "slidesPerViewAt1100": 2
+      },
+      "video": "pause other videos and play ready active video"
+    },
+    "scrollFade": {
+      "sharedCapability": true,
+      "homepageClassCount": 0,
+      "translationPx": 30,
+      "fallbackDurationMs": 1000,
+      "observerThreshold": 0.1,
+      "observerRootMargin": "0px 0px -150px 0px"
+    },
+    "runtimeVerified": false,
+    "verifiedStates": [
+      "Desktop button background scale reaches 1 and text turns marine after hover",
+      "Mobile menu reaches identity transform and viewport-sized bounds",
+      "Swiper instances initialize with observed params"
+    ]
+  },
+  "evidence": {
+    "css": "https://www.kraussmaffei.com/build/app.1dca8243.css",
+    "cssSha256": "dd7193fa38339d1f530247025d76acd4057fe1503692c0068b707c2be7a2e2be",
+    "sliders": "https://www.kraussmaffei.com/build/214.ccce868d.js",
+    "slidersSha256": "78f57beb5ae41968b712d4274f245efbbc87df61040eb0792e1e4182be7e12d0",
+    "scope": [
+      "home",
+      "injection overview",
+      "PX product detail",
+      "contact"
+    ],
+    "unknowns": [
+      "Computed styles outside captured selectors",
+      "Full keyboard/focus and touch interactions",
+      "Actual autoplay advancement",
+      "Video playback in an ordinary interactive browser",
+      "Full reduced-motion behavior",
+      "All other site templates"
+    ]
+  },
+  "runtimeVerification": {
+    "date": "2026-12-02",
+    "engine": "Installed Chrome headless via CDP",
+    "homeViewports": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "width": 1440,
+        "height": 900
+      }
+    ],
+    "productViewports": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 1440,
+        "height": 900
+      }
+    ],
+    "verified": [
+      "DINPro font availability and computed typography for captured selectors",
+      "Marine, orange and footer colors",
+      "Homepage dimensions and selected panel shapes",
+      "Mobile menu open state",
+      "Real desktop hover fill end state",
+      "Swiper initialization and configured 1/3 visible cards at mobile/desktop widths",
+      "Product title size and weight",
+      "No page-level horizontal overflow at measured sizes"
+    ],
+    "observationsFile": "kraussmaffei/runtime-observations.json",
+    "screenshots": [
+      "kraussmaffei/mobile-layout.png",
+      "kraussmaffei/desktop-layout.png",
+      "kraussmaffei/mobile-menu.png",
+      "kraussmaffei/mobile-product.png",
+      "kraussmaffei/desktop-product.png"
+    ],
+    "videoRendered": false,
+    "notVerified": [
+      "Full touch gesture behavior",
+      "Complete keyboard and focus behavior",
+      "Actual autoplay advancement timing",
+      "Complete reduced-motion coverage",
+      "Runtime of every other site template"
+    ]
+  }
+}

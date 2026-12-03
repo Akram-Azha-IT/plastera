@@ -3,10 +3,10 @@ export const heroSlides = [
     id: "injection",
     nav: "Injection",
     label: "Presses à injecter Shibaura Machine",
-    title: "Injection",
-    accent: "tout-électrique.",
+    title: "Presses à injecter",
+    accent: "entièrement électriques.",
     description:
-      "La gamme EC-SXIII associe motorisation tout-électrique et précision de moulage pour vos pièces techniques, emballages et biens de consommation.",
+      "Les presses à injecter entièrement électriques EC-SXIII associent une unité de fermeture à genouillères et une unité d’injection à entraînement électrique.",
     details: [
       {
         label: "À l’image",

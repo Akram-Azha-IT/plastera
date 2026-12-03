@@ -13,7 +13,6 @@ import { ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { heroSlides } from "@/data/heroSlides";
-import { tanker } from "@/lib/fonts";
 import {
   SHUTTER_SLICES,
   SHUTTER_DURATION,
@@ -326,7 +325,7 @@ export default function ShutterHero() {
     <div ref={track} className={s.journey} data-motion={ready && !reduced}>
       <section
         ref={root}
-        className={tanker.variable + " " + s.hero}
+        className={s.hero}
         data-hero
         data-carousel="shutter-14"
         aria-label="Machines Shibaura et matières premières"

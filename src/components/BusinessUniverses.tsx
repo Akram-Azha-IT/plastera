@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { tanker } from "@/lib/fonts";
 import s from "./BusinessUniverses.module.css";
 
 const universes = [
@@ -22,7 +21,7 @@ const universes = [
     eyebrow: "Polymères pour la plasturgie",
     title: ["Matières", "premières"],
     description:
-      "Matières de commodité et polymères techniques, adaptés à vos applications.",
+      "Matières de commodité et polymères techniques pour vos applications.",
     compactDescription: "Commodités et polymères techniques.",
     image: "/images/hero-polypropylene.jpg",
     action: "Explorer les matières",
@@ -33,7 +32,7 @@ export default function BusinessUniverses() {
   return (
     <section
       id="vision"
-      className={tanker.variable + " " + s.section}
+      className={s.section}
       aria-labelledby="universes-title"
     >
       <div className={s.inner}>
