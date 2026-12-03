@@ -7,6 +7,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...["ec230sxiii", "ec650sxiii"].map((slug) => ({
+        source: "/machines/" + slug,
+        destination: "/machines",
+        permanent: true,
+      })),
       {
         source: "/machines/ec85sxiii",
         destination: "/machines",

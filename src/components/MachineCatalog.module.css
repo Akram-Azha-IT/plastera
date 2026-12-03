@@ -545,3 +545,10 @@
     margin-left: auto;
   }
 }
+
+/* The metric specifications remain visible for every model. */
+.modelRow { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; padding:20px 0; }
+.modelName a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); }
+.modelName a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.modelName strong { overflow-wrap:anywhere; }
+.rowActions { justify-content:flex-end; width:100%; margin-left:0; }

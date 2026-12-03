@@ -121,7 +121,7 @@ function Form() {
             }
             placeholder={
               kind === "machine"
-                ? "Ex. EC230SXIII, nouvelle ligne d’injection…"
+                ? "Ex. EC250SXIIIV70, nouvelle ligne d’injection…"
                 : "Ex. PP injection, PA renforcé…"
             }
           />

@@ -66,7 +66,7 @@ export default function MachineGallery() {
           <p>{machine.description}</p>
           <div className={s.galleryTags}>
             <span>Entièrement électrique</span>
-            <span>INJECTVISOR V70</span>
+            <span>Contrôleur {machine.controller}</span>
           </div>
           <Link
             href={"/machines/" + machine.slug}
@@ -84,7 +84,7 @@ export default function MachineGallery() {
             className={s.galleryMachine}
           />
           <span className={s.galleryImageLabel}>
-            EC-SXIII / SHIBAURA MACHINE
+            {machine.series} / SHIBAURA MACHINE
           </span>
         </div>
       </div>

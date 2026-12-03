@@ -7,6 +7,7 @@ import { machineFamilies, injectionModelGroups } from "@/data/machineFamilies";
 import { machines } from "@/data/catalog";
 import { filterInjectionGroups } from "@/lib/catalogFilters";
 import s from "./MachineCatalog.module.css";
+import MachineSpecifications from "./MachineSpecifications";
 
 export default function MachineCatalog() {
   const id = useId();
@@ -192,7 +193,7 @@ export default function MachineCatalog() {
                     onChange={(event) =>
                       updateFilters(event.target.value, format)
                     }
-                    placeholder="Ex. EC230"
+                    placeholder="Ex. EC250"
                     autoComplete="off"
                     aria-controls={id + "-models"}
                   />
@@ -251,13 +252,12 @@ export default function MachineCatalog() {
                         return (
                           <li key={model} className={s.modelRow}>
                             <div className={s.modelName}>
-                              <strong>{model}</strong>
+                              {detail ? <Link href={"/machines/" + detail.slug}><strong>{model}</strong></Link> : <strong>{model}</strong>}
                               <span>
-                                {model === "EC30SXII"
-                                  ? "Série SXII"
-                                  : "Série SXIII"}
+                                {detail ? "Série " + detail.series + " / Contrôleur " + detail.controller : ""}
                               </span>
                             </div>
+                            {detail && <MachineSpecifications machine={detail} compact />}
                             <div className={s.rowActions}>
                               {detail && (
                                 <Link
@@ -289,7 +289,7 @@ export default function MachineCatalog() {
                 <div className={s.empty}>
                   <h4>Essayez une autre recherche</h4>
                   <p>
-                    Utilisez une référence comme EC230 ou consultez tous les
+                    Utilisez une référence comme EC250 ou consultez tous les
                     tonnages.
                   </p>
                   <button

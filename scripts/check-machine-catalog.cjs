@@ -16,26 +16,28 @@ const { filterInjectionGroups, normalizeModelQuery } = load(
   "src/lib/catalogFilters.ts",
 );
 const { injectionModelGroups } = load("src/data/machineFamilies.ts");
+const { machines } = load("src/data/catalog.ts");
+const source = require("../docs/data/shibaura-sxiii-2026-12-03.json");
 const models = (groups) => groups.flatMap((group) => group.models);
 test("all documented models remain available with empty filters", () =>
   assert.equal(
     models(filterInjectionGroups(injectionModelGroups, "", "all")).length,
-    21,
+    17,
   ));
 test("model search ignores case, spaces and separators", () =>
   assert.deepEqual(
-    models(filterInjectionGroups(injectionModelGroups, "ec-230 sx iii", "all")),
-    ["EC230SXIII"],
+    models(filterInjectionGroups(injectionModelGroups, "ec-250 sx iii v70", "all")),
+    ["EC250SXIIIV70"],
   ));
 test("partial search finds the model without requiring its series", () =>
   assert.deepEqual(
-    models(filterInjectionGroups(injectionModelGroups, "230", "all")),
-    ["EC230SXIII"],
+    models(filterInjectionGroups(injectionModelGroups, "250", "all")),
+    ["EC250SXIIIV70"],
   ));
 test("format and model search are combined", () =>
   assert.equal(
     models(
-      filterInjectionGroups(injectionModelGroups, "EC650", "Petit tonnage"),
+      filterInjectionGroups(injectionModelGroups, "EC720", "Petit tonnage"),
     ).length,
     0,
   ));
@@ -47,7 +49,7 @@ test("format filters return only their group", () => {
   );
   assert.equal(filtered.length, 1);
   assert.equal(filtered[0].models.length, 7);
-  assert.ok(filtered[0].models.includes("EC30SXII"));
+  assert.ok(filtered[0].models.includes("EC30SXIIV50"));
 });
 test("unknown models return an empty result", () =>
   assert.equal(
@@ -56,24 +58,45 @@ test("unknown models return an empty result", () =>
   ));
 test("searching does not mutate the catalog", () => {
   const before = JSON.stringify(injectionModelGroups);
-  filterInjectionGroups(injectionModelGroups, "EC230", "all");
+  filterInjectionGroups(injectionModelGroups, "EC250", "all");
   assert.equal(JSON.stringify(injectionModelGroups), before);
 });
 test("normalization tolerates accents and empty input", () => {
-  assert.equal(normalizeModelQuery("é c 230"), "EC230");
+  assert.equal(normalizeModelQuery("é c 250"), "EC250");
   assert.equal(normalizeModelQuery(""), "");
 });
 
-// Source: Shibaura Machine EC-SXIII LINE UP, reviewed 2026-12-03.
-test("tonnage groups follow the manufacturer's international lineup", () => {
-  const expected = [
-    ["Petit tonnage", ["EC30SXII", "EC50SXIII", "EC75SXIII", "EC100SXIII", "EC130SXIII", "EC180SXIII", "EC230SXIII"]],
-    ["Moyen tonnage", ["EC280SXIII", "EC350SXIII", "EC450SXIII", "EC550SXIII"]],
-    ["Fort tonnage", ["EC650SXIII", "EC850SXIII", "EC1000SXIII"]],
-    ["Très fort tonnage", ["EC1300SXIII", "EC1300SXIIIW", "EC1600SXIII", "EC1600SXIIIW", "EC1800SXIII", "EC2500SXIII", "EC3000SXIII"]],
-  ];
-  for (const [label, references] of expected) {
-    assert.deepEqual(injectionModelGroups.find(group => group.label === label)?.models, references);
+
+test("catalog contains exactly the models listed on the French Shibaura source", () => {
+  assert.deepEqual(machines.map(machine => machine.name), source.models.map(machine => machine.name));
+  assert.deepEqual(models(injectionModelGroups), machines.map(machine => machine.name));
+  assert.equal(new Set(machines.map(machine => machine.slug)).size, 17);
+});
+
+test("each model preserves its own metric values, source and specification document", () => {
+  for (const original of source.models) {
+    const machine = machines.find(item => item.slug === original.slug);
+    assert.ok(machine, original.name);
+    assert.deepEqual(machine.specifications.map(item => item.value), original.specs.map(item => item.value));
+    assert.equal(machine.sourceUrl, original.sourceUrl);
+    assert.equal(machine.specificationPdf, original.specificationPdf);
+    assert.equal(machine.series, original.series);
+    assert.equal(machine.controller, original.controller);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', 'public', machine.image)));
   }
-  assert.equal(new Set(models(injectionModelGroups)).size, 21);
+});
+
+test("EC30 retains SXII/V50 and missing EC950 PDF is not invented", () => {
+  const small = machines.find(machine => machine.slug === 'ec30sxiiv50');
+  assert.equal(small.series, 'SXII');
+  assert.equal(small.controller, 'V50');
+  assert.equal(machines.find(machine => machine.slug === 'ec950sxiiiv70').specificationPdf, null);
+});
+
+const { formatMachineSpecification } = load("src/lib/machineSpecifications.ts");
+test("French display preserves range endpoints and handles source dimension separators", () => {
+  assert.equal(formatMachineSpecification("145 to 1063"), "145 à 1\u202f063");
+  assert.equal(formatMachineSpecification("1300 \u0445 1300"), "1\u202f300 × 1\u202f300");
+  assert.equal(formatMachineSpecification("610 x 560"), "610 × 560");
+  assert.equal(formatMachineSpecification("30"), "30");
 });

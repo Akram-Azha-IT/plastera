@@ -56,9 +56,7 @@ export default function InjectionLineup() {
       </div>
       <div className="lineup-source">
         <p>
-          EC30SXII appartient à la génération SXII. Les autres références
-          présentées appartiennent à la série SXIII. Contactez notre équipe pour
-          votre configuration et les conditions de fourniture.
+          Les 17 modèles présentés reprennent les références du catalogue Shibaura en français. L’EC30SXIIV50 appartient à la série SXII et utilise le contrôleur V50.
         </p>
         <a
           className="text-link"

@@ -1,0 +1,482 @@
+{
+  "checkedOn": "2026-12-03",
+  "categoryUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/",
+  "models": [
+    {
+      "slug": "ec30sxiiv50",
+      "name": "EC30SXIIV50",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec30sxiiv50/",
+      "specs": [
+        {
+          "value": "30",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "320 x 290",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "440 x 420",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "13 to 45",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/1tcblzec/shibaura-ec30sxii.jpg",
+      "imageAlt": "EC30SXIIV50",
+      "specificationPdf": "https://shibaura-machine.ca/media/a5wnpsx2/ec30sxii_spec-sheet_03-26-2020.pdf",
+      "controller": "V50",
+      "series": "SXII"
+    },
+    {
+      "slug": "ec55sxiiiv70",
+      "name": "EC55SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec55sxiiiv70/",
+      "specs": [
+        {
+          "value": "50",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "410 x 360",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "510 x 460",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "29 to 63",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/aylaogak/shibaura-ec55sxiii.jpg",
+      "imageAlt": "Shibaura EC55SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/bzzlfnyc/ec55sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec85sxiiiv70",
+      "name": "EC85SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec85sxiiiv70/",
+      "specs": [
+        {
+          "value": "75",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "410 x 360",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "580 x 530",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "35 to 120",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/edvbyfaw/shibaura-ec85sxiii.jpg",
+      "imageAlt": "Shibaura EC85SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/vclhdw2l/ec85sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec110sxiiiv70",
+      "name": "EC110SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec110sxiiiv70/",
+      "specs": [
+        {
+          "value": "100",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "460 x 410",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "660 x 610",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "72 to 230",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/vuhlz5rd/shibaura-ec110sxiii.jpg",
+      "imageAlt": "EC110SXIIIV70 Mainpic",
+      "specificationPdf": "https://shibaura-machine.ca/media/t1fpazp2/ec110sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec140sxiiiv70",
+      "name": "EC140SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec140sxiiiv70/",
+      "specs": [
+        {
+          "value": "130",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "510 x 460",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "720 x 670",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "72 to 230",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/o3gpm3ds/shibaura-ec140sxiii.jpg",
+      "imageAlt": "EC140SXIIIV70 Mainpic",
+      "specificationPdf": "https://shibaura-machine.ca/media/tcljjbmu/ec140sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec200sxiiiv70",
+      "name": "EC200SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec200sxiiiv70/",
+      "specs": [
+        {
+          "value": "180",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "560 x 510",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "790 x 740",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "145 to 437",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/0gjoavuz/shibaura-ec200sx-i.jpg",
+      "imageAlt": "Shibaura EC200SXⅡI",
+      "specificationPdf": "https://shibaura-machine.ca/media/1qyloebg/ec200sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec250sxiiiv70",
+      "name": "EC250SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec250sxiiiv70/",
+      "specs": [
+        {
+          "value": "230",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "610 x 560",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "880 x 830",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "145 to 1063",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/d4zj5gk1/shibaura-ec250sxiii.jpg",
+      "imageAlt": "Shibaura EC250SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/ghngl3ci/ec250sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec310sxiiiv70",
+      "name": "EC310SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec310sxiiiv70/",
+      "specs": [
+        {
+          "value": "280",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "730 x 660",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1030 x 960",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "365 to 1063",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/y5cb4v4n/shibaura-ec310sx.jpg",
+      "imageAlt": "Shibaura EC310SXⅢ",
+      "specificationPdf": "https://shibaura-machine.ca/media/v2ej3v1o/ec310sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec390sxiiiv70",
+      "name": "EC390SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec390sxiiiv70/",
+      "specs": [
+        {
+          "value": "350",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "820 x 740",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1110 x 1030",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "365 to 1610",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/5fnblbjv/shibaura-ec390sx.jpg",
+      "imageAlt": "Shibaura EC390SXⅢ",
+      "specificationPdf": "https://shibaura-machine.ca/media/edvjgbml/ec390sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec500sxiiiv70",
+      "name": "EC500SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec500sxiiiv70/",
+      "specs": [
+        {
+          "value": "450",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "870 x 810",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1230 x 1160",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "542 to 2190",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/ybtfv01y/shibaura-ec500sxiii.jpg",
+      "imageAlt": "Shibaura EC500SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/ju5fggrl/ec500sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec610sxiiiv70",
+      "name": "EC610SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec610sxiiiv70/",
+      "specs": [
+        {
+          "value": "550",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "970 x 910",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1365 x 1300",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1230 to 3542",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/gr5hmw3m/shibaura-ec610sxiii.jpg",
+      "imageAlt": "Shibaura EC610SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/x12bvjjl/ec610sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec720sxiiiv70",
+      "name": "EC720SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec720sxiiiv70/",
+      "specs": [
+        {
+          "value": "650",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "1060 x 960",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1500 x 1400",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "2900 to 5200",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/dbrcjxrb/shibaura-ec720sx.jpg",
+      "imageAlt": "EC720SXIIIV70",
+      "specificationPdf": "https://shibaura-machine.ca/media/lokgs1tc/ec720sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec950sxiiiv70",
+      "name": "EC950SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec950sxiiiv70/",
+      "specs": [
+        {
+          "value": "850",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "1320 x 1320",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1790 x 1790",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "2900 to 7141",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/nl2m0zbt/shibaura-ec950sxiii.jpg",
+      "imageAlt": "Shibaura EC950SXIII",
+      "specificationPdf": null,
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec1100sxiiiv70",
+      "name": "EC1100SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec1100sxiiiv70/",
+      "specs": [
+        {
+          "value": "1000",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "1300 х 1300",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "1790 x 1790",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "2898 to 5198",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/ko3h4gdm/shibaura-ec1100sxiii.jpg",
+      "imageAlt": "Shibaura EC1100SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/k00p4gzs/ec1100sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec1450sxiiiv70",
+      "name": "EC1450SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec1450sxiiiv70/",
+      "specs": [
+        {
+          "value": "1300",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "1400 x 1400",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "2000 x 2000",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "6044 to 10900",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/a3mf1sbm/shibaura-ec1450sx.jpg",
+      "imageAlt": "Shibaura EC1450SXⅢ",
+      "specificationPdf": "https://shibaura-machine.ca/media/3xcf2kll/ec1450sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec1950sxiiiv70",
+      "name": "EC1950SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec1950sxiiiv70/",
+      "specs": [
+        {
+          "value": "1800",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "1850 x 1660",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "2600 x 2350",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "6044 to 10900",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/bnoocxf2/shibaura-ec1950sxiii.jpg",
+      "imageAlt": "Shibaura EC1950SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/hhrpzazm/ec1950sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    },
+    {
+      "slug": "ec2750sxiiiv70",
+      "name": "EC2750SXIIIV70",
+      "sourceUrl": "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/ec2750sxiiiv70/",
+      "specs": [
+        {
+          "value": "2500",
+          "label": "Tonnage - Métrique (Tonnes métriques)"
+        },
+        {
+          "value": "2145 x 1795",
+          "label": "Distance entre les colonnes (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "3000 x 2350",
+          "label": "Dimensions du plateau (H x V) - Métrique (mm)"
+        },
+        {
+          "value": "10890 to 14230",
+          "label": "Capacité d'injection (PS) - Métrique (g)"
+        }
+      ],
+      "imageUrl": "https://shibaura-machine.ca/media/rcin0sua/shibaura-ec2750sxiii.jpg",
+      "imageAlt": "Shibaura EC2750SXIII",
+      "specificationPdf": "https://shibaura-machine.ca/media/2u0fn13x/ec2750sxiii_spec-sheet_03-26-2020.pdf",
+      "controller": "V70",
+      "series": "SXIII"
+    }
+  ]
+}

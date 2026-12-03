@@ -8,7 +8,7 @@ export const machineFamilies = [
     intro: "Transformer le polymère en pièce finie.",
     description:
       "Des presses à injecter entièrement électriques pour la production de pièces techniques, d’emballages et de biens de consommation.",
-    source: "https://shibaura-machine.com/injection-molding-machines/",
+    source: "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/",
     sourceLabel: "Gamme injection Shibaura Machine",
     ranges: [
       {
@@ -135,25 +135,45 @@ export const machineFamilies = [
   },
 ];
 
-// Nomenclature reprise du tableau LINE UP du constructeur, sans inventer de spécifications.
-// EC30 appartient à la génération SXII ; il ne doit pas être présenté comme un SXIII.
-export const injectionLineupSource =
-  "https://www.shibaura-machine.co.jp/en/product/shashutsu/lineup/ecsx3/";
+// References published in the French Canadian SXIII catalogue, checked 2026-12-03.
+// EC30SXIIV50 remains an SXII machine with a V50 controller.
+export const injectionLineupSource = "https://shibaura-machine.ca/fr/machines-de-moulage-par-injection/les-specifications/machines-entierement-electriques/sxiii/";
 export const injectionModelGroups = [
   {
-    label: "Petit tonnage",
-    models: ["EC30SXII", "EC50SXIII", "EC75SXIII", "EC100SXIII", "EC130SXIII", "EC180SXIII", "EC230SXIII"],
+    "label": "Petit tonnage",
+    "models": [
+      "EC30SXIIV50",
+      "EC55SXIIIV70",
+      "EC85SXIIIV70",
+      "EC110SXIIIV70",
+      "EC140SXIIIV70",
+      "EC200SXIIIV70",
+      "EC250SXIIIV70"
+    ]
   },
   {
-    label: "Moyen tonnage",
-    models: ["EC280SXIII", "EC350SXIII", "EC450SXIII", "EC550SXIII"],
+    "label": "Moyen tonnage",
+    "models": [
+      "EC310SXIIIV70",
+      "EC390SXIIIV70",
+      "EC500SXIIIV70",
+      "EC610SXIIIV70"
+    ]
   },
   {
-    label: "Fort tonnage",
-    models: ["EC650SXIII", "EC850SXIII", "EC1000SXIII"],
+    "label": "Fort tonnage",
+    "models": [
+      "EC720SXIIIV70",
+      "EC950SXIIIV70",
+      "EC1100SXIIIV70"
+    ]
   },
   {
-    label: "Très fort tonnage",
-    models: ["EC1300SXIII", "EC1300SXIIIW", "EC1600SXIII", "EC1600SXIIIW", "EC1800SXIII", "EC2500SXIII", "EC3000SXIII"],
-  },
+    "label": "Très fort tonnage",
+    "models": [
+      "EC1450SXIIIV70",
+      "EC1950SXIIIV70",
+      "EC2750SXIIIV70"
+    ]
+  }
 ];

@@ -66,3 +66,7 @@ The archived ShutterHero implementation used Tanker Regular, published by Indian
 The active IndustrialHero, navigation and shared components adapt the observed KraussMaffei design language to Plastera content. No KraussMaffei logos, product imagery or DINPro font files are bundled. The audit and implementation decisions are documented in docs/design-system-kraussmaffei.md.
 
 Barlow Light, Regular, Medium and Bold are self-hosted from the Google Fonts distribution at https://github.com/google/fonts/tree/main/ofl/barlow, under the SIL Open Font License. Copyright and license: public/fonts/OFL-Barlow.txt. Barlow is an intentional substitute for the reference DINPro typeface.
+
+## French Shibaura machine catalogue
+
+The 17 photographs in public/images/machines are the original product photographs from the corresponding French Shibaura Canada model pages. Source URLs and model associations are retained in docs/data/shibaura-sxiii-2026-12-03.json and docs/catalogue-shibaura-sxiii.md. They illustrate the manufacturer's equipment represented by the site owner. Technical data was transcribed from those same public pages; North American stock and warranty claims are not reproduced.
